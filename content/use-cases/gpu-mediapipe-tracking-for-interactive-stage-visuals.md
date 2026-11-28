@@ -5,7 +5,7 @@ category: "TouchDesigner"
 tools: ["TouchDesigner", "MediaPipe"]
 difficulty: Beginner
 source_url: https://github.com/torinmb/mediapipe-touchdesigner
-summary: "MediaPipe.tox tracks face, hands, and pose from a webcam inside TouchDesigner. Enable the models, then read the tracking CHOPs."
+summary: "MediaPipe.tox tracks face, hands, and pose from a webcam inside TouchDesigner. It is GPU accelerated and skips Interactive Segmentation and Image Embedding."
 ---
 
 ## What it does

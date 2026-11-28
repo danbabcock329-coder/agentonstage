@@ -5,7 +5,7 @@ category: "TouchDesigner"
 tools: ["TouchDesigner", "MCP"]
 difficulty: Beginner
 source_url: https://github.com/bottobot/touchdesigner-mcp-server
-summary: "A documentation-focused MCP server so an assistant can look up operators, Python API details and tutorials instead of guessing."
+summary: "A documentation-focused MCP server so an assistant can look up operators, Python API details and tutorials from local JSON, with no network requests."
 ---
 
 ## What it does

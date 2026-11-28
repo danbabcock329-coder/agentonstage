@@ -5,7 +5,7 @@ category: "Show Control"
 tools: ["Bitfocus Companion"]
 difficulty: Beginner
 source_url: https://companion.free/user-guide/v4.1/config/triggers/
-summary: "Companion triggers run a button action on a timer, a variable change, or startup. They are the automation layer to put under an agent."
+summary: "Companion triggers run a button action on a timer, a variable change, or startup. New triggers start disabled. Any one event fires; AND logic is a condition."
 ---
 
 ## What it does
