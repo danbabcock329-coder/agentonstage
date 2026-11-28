@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["Ableton Live", "OSC", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/Simon-Kansara/ableton-live-mcp-server
-summary: "Turns AbletonOSC addresses into MCP tools for Live session and transport control. It needs Python 3.8+, python-osc, fastmcp, and uv."
+summary: "Turns AbletonOSC addresses into MCP tools for Live session and transport. Install AbletonOSC, then run osc_daemon.py. Needs Python 3.8+ and uv."
 ---
 
 ## What it does

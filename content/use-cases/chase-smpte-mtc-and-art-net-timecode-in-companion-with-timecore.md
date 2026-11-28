@@ -5,7 +5,7 @@ category: "Show Control"
 tools: ["Bitfocus Companion", "Visual Productions TimeCore", "Timecode"]
 difficulty: Intermediate
 source_url: https://bitfocus.io/connections/visualproductions-timecore
-summary: "The TimeCore module brings a Visual Productions TimeCore into Companion, so buttons and triggers can show and react to incoming timecode."
+summary: "The TimeCore module brings a Visual Productions TimeCore into Companion so buttons can show tc_smpte or tc_mtc and flag when that timecode source drops."
 ---
 
 ## What it does

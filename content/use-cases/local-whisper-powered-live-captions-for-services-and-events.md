@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["Whisper", "OBS"]
 difficulty: Beginner
 source_url: https://github.com/Church-Cap/Live-Church-Captions
-summary: "Church Cap runs local Whisper captions from one audio feed, serves them to phones on venue Wi-Fi, and can add an OBS browser source."
+summary: "Church Cap runs local Whisper captions from one audio feed, serves them to phones on venue Wi-Fi, and can add an OBS browser source for the stream."
 ---
 
 ## What it does
