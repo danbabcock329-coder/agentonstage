@@ -6,7 +6,7 @@ tools: ["Christie Pandoras Box", "TCP"]
 difficulty: Intermediate
 source_url: https://pandorasboxhelpfile.com/home/tcp-ip_pb_inputprotocol.htm
 labels: ["Commercial product"]
-summary: "Pandoras Box connects as a TCP client to port 23. After header FF 00 00 00, (Play) runs the sequence and (Cue13) jumps to cue 13."
+summary: "Pandoras Box connects as a TCP client to port 23, which the help file says cannot be changed. After header FF 00 00 00, (Play) runs the sequence."
 ---
 
 ## What it does

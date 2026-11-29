@@ -5,7 +5,7 @@ category: "Show Control"
 tools: ["Open Stage Control", "OSC"]
 difficulty: Intermediate
 source_url: https://openstagecontrol.ammd.net/docs/remote-control/
-summary: "Open Stage Control clients take OSC /SET, /GET, and session commands, so show control can move widgets and open a session file."
+summary: "Open Stage Control clients take OSC /SET, /GET, and session commands, so show control can move widgets and open a session. /STATE/SET can skip the send."
 ---
 
 ## What it does

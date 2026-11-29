@@ -6,7 +6,7 @@ tools: ["Vezér", "OSC"]
 difficulty: Intermediate
 source_url: https://imimot.com/help/vezer/controlling-vezer/osc
 labels: ["Commercial product"]
-summary: "Vezér runs /vezer/triggercompwithname with a string. A playhead float of 0.5 jumps to the middle. Cue OSC indexes start at 1."
+summary: "Vezér runs /vezer/triggercompwithname with a string. A playhead float of 0.5 jumps to the middle. Cue indexes start at 1. The OSC pages print no UDP port."
 ---
 
 ## What it does

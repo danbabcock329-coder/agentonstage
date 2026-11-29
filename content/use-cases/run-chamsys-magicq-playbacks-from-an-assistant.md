@@ -6,7 +6,7 @@ tools: ["ChamSys MagicQ", "MCP"]
 difficulty: Advanced
 source_url: https://github.com/ssalinas/MagicQ-MCP
 labels: ["Experimental"]
-summary: "MagicQ-MCP sends ChamSys remote Ethernet commands so an assistant can run playbacks, set channels, and record looks on MagicQ."
+summary: "MagicQ-MCP sends ChamSys remote Ethernet commands so an assistant can run playbacks, set channels, and record looks. Playback Sync Port is 6553."
 ---
 
 ## What it does
