@@ -5,7 +5,7 @@ category: "TouchDesigner"
 tools: ["TouchDesigner", "td-cli", "HTTP"]
 difficulty: Intermediate
 source_url: https://github.com/0dot77/td-cli
-summary: "A Go CLI talks to a live TouchDesigner project over HTTP on port 9500, so an agent can inspect, wire, and roll back operators."
+summary: "A Go CLI talks to a live TouchDesigner project over HTTP on 127.0.0.1 port 9500, so an agent can inspect, wire, and roll back. Without a token, exec is open."
 ---
 
 ## What it does

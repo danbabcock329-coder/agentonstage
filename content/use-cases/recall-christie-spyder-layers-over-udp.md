@@ -6,7 +6,7 @@ tools: ["Christie Spyder X80", "UDP"]
 difficulty: Intermediate
 source_url: https://www.christiedigital.com/globalassets/resources/public/020-102207-08-christie-lit-man-ref-spyder-commands.pdf
 labels: ["Commercial product"]
-summary: "Spyder X80 takes UDP on port 11116. Each packet starts with the 10-byte spyder header. FKR 3002 recalls function key 2 on page 3."
+summary: "Spyder X80 takes UDP on port 11116 with no extra setup. Each packet starts with the 10-byte spyder header. FKR 3002 recalls function key 2 on page 3."
 ---
 
 ## What it does

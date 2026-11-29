@@ -6,7 +6,7 @@ tools: ["Synesthesia", "OSC"]
 difficulty: Intermediate
 source_url: https://synesthesia.live/docs/manual/osc.html
 labels: ["Commercial product"]
-summary: "Synesthesia Pro listens on the OSC input port you set. /scenes/hexarray launches Hex Array. /playlist/next steps the playlist."
+summary: "Synesthesia Pro listens on the OSC input port you set, any integer up to 65535. /scenes/hexarray launches Hex Array. /playlist/next steps the playlist."
 ---
 
 ## What it does
