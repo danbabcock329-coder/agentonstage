@@ -1,5 +1,5 @@
 ---
-title: "Use Embody as a full MCP toolkit for TouchDesigner projects"
+title: "Use Embody as an MCP toolkit for TouchDesigner"
 slug: use-embody-as-a-full-mcp-toolkit-for-touchdesigner-projects
 category: "TouchDesigner"
 tools: ["TouchDesigner", "MCP"]

@@ -6,7 +6,7 @@ tools: ["MA Lighting dot2", "MSC", "UDP"]
 difficulty: Advanced
 source_url: https://help.malighting.com/dot2/en/help/key_ht_usemidiandmsc.html
 labels: ["Commercial product"]
-summary: "dot2 takes MSC over UDP when Mode is Ethernet. The documented Go to cue 35 starts 47 4D 41 00. Only the session master accepts it."
+summary: "dot2 takes MSC over UDP when Mode is Ethernet. The documented Go to cue 35 starts 47 4D 41 00. Only the session master accepts it. Mode defaults to Disabled."
 ---
 
 ## What it does

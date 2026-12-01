@@ -24,7 +24,7 @@ sACN uses the same network address field, and `Multicast` builds the IP from the
 
 Packet Per Channel for Art-Net or sACN can take a Routing Table DAT. Each row can set `net`, `subnet`, `universe`, and `netaddress`. Any of those columns can be left out, and the CHOP parameter fills in for the missing column. If you clear the Routing Table parameter, the page says the address you set is used for the first channel and the other channels take the following addresses.
 
-[Bridge DMX, Art-Net and sACN with Open Lighting Architecture](/use-cases/bridge-dmx-art-net-and-sacn-with-open-lighting-architecture) is a separate daemon and a web UI on port 9090. This page is the CHOP inside the TouchDesigner process.
+[Bridge DMX, Art-Net and sACN with OLA](/use-cases/bridge-dmx-art-net-and-sacn-with-open-lighting-architecture) is a separate daemon and a web UI on port 9090. This page is the CHOP inside the TouchDesigner process.
 
 ## How to set it up
 

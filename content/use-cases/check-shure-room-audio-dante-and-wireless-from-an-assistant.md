@@ -1,5 +1,5 @@
 ---
-title: "Check Shure room audio, Dante and wireless from an assistant"
+title: "Check Shure room, Dante and wireless audio"
 slug: check-shure-room-audio-dante-and-wireless-from-an-assistant
 category: "Audio"
 tools: ["Shure MXA", "Shure ULX-D", "Shure QLX-D", "Dante", "MCP"]

@@ -1,5 +1,5 @@
 ---
-title: "Recall Yamaha CL, QL and TF scenes over the remote protocol"
+title: "Recall Yamaha CL, QL and TF scenes remotely"
 slug: recall-yamaha-cl-ql-and-tf-scenes-over-the-remote-protocol
 category: "Audio"
 tools: ["Yamaha CL", "Yamaha QL", "Yamaha TF"]
