@@ -1,5 +1,5 @@
 ---
-title: "Local Whisper-powered live captions for services and events"
+title: "Local Whisper captions for services and events"
 slug: local-whisper-powered-live-captions-for-services-and-events
 category: "Audio"
 tools: ["Whisper", "OBS"]

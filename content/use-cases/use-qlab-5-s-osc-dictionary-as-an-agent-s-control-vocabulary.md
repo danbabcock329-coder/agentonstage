@@ -1,5 +1,5 @@
 ---
-title: "Use QLab 5's OSC dictionary as an agent's control vocabulary"
+title: "Use QLab 5's OSC dictionary as control vocabulary"
 slug: use-qlab-5-s-osc-dictionary-as-an-agent-s-control-vocabulary
 category: "Show Control"
 tools: ["QLab 5", "OSC"]

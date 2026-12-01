@@ -1,5 +1,5 @@
 ---
-title: "Bridge DMX, Art-Net and sACN with Open Lighting Architecture"
+title: "Bridge DMX, Art-Net and sACN with OLA"
 slug: bridge-dmx-art-net-and-sacn-with-open-lighting-architecture
 category: "Lighting"
 tools: ["OLA", "DMX", "Art-Net", "sACN"]

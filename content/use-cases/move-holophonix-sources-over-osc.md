@@ -6,7 +6,7 @@ tools: ["HOLOPHONIX", "OSC"]
 difficulty: Intermediate
 source_url: https://holophonix.xyz/documentation/docs/external_controls/osc
 labels: ["Commercial product"]
-summary: "HOLOPHONIX receives OSC on port 4003 by default. /bus/2/gain -2.5 sets bus 2 to -2.5 dB. /get /master/gain reads the master level."
+summary: "HOLOPHONIX receives OSC on port 4003 by default. /bus/2/gain -2.5 sets bus 2 to -2.5 dB. Outgoing OSC stays off until a destination is activated."
 ---
 
 ## What it does

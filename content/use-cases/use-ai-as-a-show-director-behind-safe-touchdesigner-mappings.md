@@ -1,5 +1,5 @@
 ---
-title: "Use AI as a show director behind safe TouchDesigner mappings"
+title: "Use AI behind safe TouchDesigner show mappings"
 slug: use-ai-as-a-show-director-behind-safe-touchdesigner-mappings
 category: "Show Control"
 tools: ["TouchDesigner", "tdmcp", "LLM"]

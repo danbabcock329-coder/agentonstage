@@ -23,7 +23,7 @@ Preset recall is `ssrecall` plus an index. The command list says this command is
 
 An MRX7-D parameter is not addressed until it is in the Remote Control Setup List, created in MTX-MRX Editor and uploaded at synchronization. The raw set for that list is `set MTX:Index_1 0 0 -7760`, answered `OK set MTX:Index_1 0 0 -7760 "-77.60"`. The same page says V2.02 and earlier used `MTX:Index_001`. On MTX3, MTX5-D, XMV, EXi8, and EXo8 the address is `MTX:mem_` plus MemNo, UniqueId, ElmNo, Xpos, Ypos, PrmNo, and IndexNo. The worked set is `set MTX:mem_512/60000/0/0/0/0/0 0 0 -7760`, answered `OK set MTX:mem_512/60000/0/0/0/0/0 0 0 -7760 "-77.60"`. The meaning line calls that the 1ch level of the DCA fader. Section 7 labels UniqueId 60000 as the input-channel fader level, in dB times 100, from negative infinity to 10.00 dB. A value outside the range is clamped, and that reply is `OKm` rather than `OK`.
 
-[Recall Yamaha CL, QL and TF scenes over the remote protocol](/use-cases/recall-yamaha-cl-ql-and-tf-scenes-over-the-remote-protocol) also uses TCP port 49280. That page's scene recall is `ssrecall_ex MIXER:Lib/Scene`. This spec's preset recall is `ssrecall`, and its MRX snapshot recall is `ssrecall_ex list`.
+[Recall Yamaha CL, QL and TF scenes remotely](/use-cases/recall-yamaha-cl-ql-and-tf-scenes-over-the-remote-protocol) also uses TCP port 49280. That page's scene recall is `ssrecall_ex MIXER:Lib/Scene`. This spec's preset recall is `ssrecall`, and its MRX snapshot recall is `ssrecall_ex list`.
 
 ## How to set it up
 

@@ -1,5 +1,5 @@
 ---
-title: "Cut a Ross Carbonite and fire custom controls over RossTalk"
+title: "Fire Ross Carbonite cuts and custom controls"
 slug: cut-a-ross-carbonite-and-fire-custom-controls-over-rosstalk
 category: "LED/Video"
 tools: ["Ross Carbonite", "RossTalk"]
