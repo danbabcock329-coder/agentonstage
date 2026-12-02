@@ -6,7 +6,7 @@ tools: ["Zero 88 ZerOS", "Zero 88 FLX", "OSC", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/MaybeItsAdam/zeros-mcp
 labels: ["Experimental"]
-summary: "An MCP server that drives Zero 88 FLX and ZerOS Server consoles over OSC: cues, playbacks, grand master, blackout and user macros."
+summary: "An MCP server for ZerOS 7.14 or later fires cues, playbacks, and macros over OSC. The README's receive port is 8830. ZerOS does not send OSC back."
 ---
 
 ## What it does

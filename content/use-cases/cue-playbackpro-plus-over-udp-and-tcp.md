@@ -6,7 +6,7 @@ tools: ["PlaybackPro Plus", "UDP", "TCP"]
 difficulty: Intermediate
 source_url: https://www.dtvideolabs.com/resources/PlaybackProPlusUserGuide.pdf
 labels: ["Commercial product"]
-summary: "PlaybackPro Plus 3.8 listens for UDP on port 7000 and TCP on port 4647. TA takes the preview clip. GTxxxx loads a clip and takes it."
+summary: "PlaybackPro Plus 3.8 listens for UDP on port 7000 and TCP on port 4647. TA takes the preview clip. No Control stops listening. GTxxxx loads and takes."
 ---
 
 ## What it does
