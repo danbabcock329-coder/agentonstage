@@ -5,7 +5,7 @@ category: "LED/Video"
 tools: ["Resolume Arena", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/drohi-r/resolume-mcp
-summary: "An MCP server with about 200 tools for Resolume Arena playback, composition, and Advanced Output. It uses the HTTP API on port 8080."
+summary: "An MCP server with about 200 tools for Resolume Arena playback, composition, and Advanced Output. Enable the HTTP API. The server connects to port 8080."
 ---
 
 ## What it does

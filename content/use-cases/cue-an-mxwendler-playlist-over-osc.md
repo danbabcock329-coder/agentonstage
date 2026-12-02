@@ -6,7 +6,7 @@ tools: ["MXWendler", "OSC"]
 difficulty: Intermediate
 source_url: https://wiki.mxwendler.net/index.php?title=OSC_command_reference
 labels: ["Commercial product"]
-summary: "MXWendler receives OSC once Receive OSC is enabled. The wiki recommends port 7000. /mxw/playlist/play with 0 plays the active item."
+summary: "MXWendler receives OSC once Receive OSC is enabled. The wiki recommends port 7000. /mxw/playlist/play with 0 plays the active item. Logging is marked (r)."
 ---
 
 ## What it does

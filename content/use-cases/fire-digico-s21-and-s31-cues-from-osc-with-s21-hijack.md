@@ -6,7 +6,7 @@ tools: ["DiGiCo S21", "DiGiCo S31", "OSC"]
 difficulty: Advanced
 source_url: https://github.com/pob31/S21_HiJack
 labels: ["Experimental"]
-summary: "S21 HiJack sits in front of a DiGiCo S21 or S31 and recalls scoped snapshots, macros, and a cue list from OSC, including from QLab."
+summary: "S21 HiJack sits in front of a DiGiCo S21 or S31. /cue/go on trigger port 53001 recalls the cue list. /snapshot/recall honours that snapshot's scope."
 ---
 
 ## What it does

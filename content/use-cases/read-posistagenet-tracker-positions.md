@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["PosiStageNet", "UDP"]
 difficulty: Intermediate
 source_url: https://github.com/vyv/psn-cpp/blob/master/doc/PosiStageNetprotocol_v2.03_2019_09_09.pdf
-summary: "PosiStageNet 2.03 multicasts on UDP 236.10.10.10 port 56565. A data packet's position chunk is three little-endian floats, in meters."
+summary: "PosiStageNet 2.03 multicasts on UDP 236.10.10.10 port 56565. PSN_DATA defaults to 60 Hz. A position chunk is three little-endian floats, in meters."
 ---
 
 ## What it does

@@ -6,7 +6,7 @@ tools: ["ETC ColorSource AV", "OSC", "UDP"]
 difficulty: Intermediate
 source_url: https://www.etcconnect.com/webdocs/Controls/ColorSourceAV_onlinehelp/en/Content/CommandsOSC.html
 labels: ["Commercial product"]
-summary: "ColorSource AV receives OSC on UDP. The default receive port is 8005. /cs/playback/go runs the next cue, and /cs/ping opens output."
+summary: "ColorSource AV receives OSC on UDP only. Receive defaults to port 8005 and send to 8006. /cs/playback/go runs the next cue. TCP OSC is not supported."
 ---
 
 ## What it does
