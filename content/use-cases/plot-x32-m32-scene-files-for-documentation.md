@@ -5,7 +5,7 @@ category: "Production Ops"
 tools: ["Behringer X32", "Midas M32"]
 difficulty: Beginner
 source_url: https://github.com/lucaelin/scnplot
-summary: "A browser app that turns an X32 or M32 .scn file into a printable channel plot for a show binder or rider, with no console connected."
+summary: "The page at lucaelin.github.io/scnplot turns an X32 or M32 .scn file into a printable channel plot for a binder or rider, with no console connected."
 ---
 
 ## What it does

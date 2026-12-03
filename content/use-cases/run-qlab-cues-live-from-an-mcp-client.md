@@ -5,7 +5,7 @@ category: "Show Control"
 tools: ["QLab", "OSC", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/magichao326/qlab-mcp
-summary: "An MCP server that queries a QLab workspace, searches cues, and fires or stops them over OSC. It can also send raw OSC or AppleScript."
+summary: "An MCP server that queries a QLab workspace and fires cues over OSC. Defaults are send port 53000 and receive port 53001. It can also send raw OSC."
 ---
 
 ## What it does

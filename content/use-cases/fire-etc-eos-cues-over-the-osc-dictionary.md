@@ -6,7 +6,7 @@ tools: ["ETC Eos", "OSC"]
 difficulty: Intermediate
 source_url: https://www.etcconnect.com/WebDocs/Controls/EosFamilyOnlineHelp/en/Content/22_Show_Control/08_OSC/OSC_Dictionary.htm
 labels: ["Commercial product"]
-summary: "Eos OSC input starts with /eos. /eos/cue/1/1.5/fire runs cue 1.5 in list 1. ETC's QLab article enables OSC RX and uses UDP port 8000."
+summary: "Eos OSC input starts with /eos, and replies start with /eos/out. /eos/cue/1/1.5/fire runs cue 1.5 in list 1. The QLab article uses UDP 8000."
 ---
 
 ## What it does
