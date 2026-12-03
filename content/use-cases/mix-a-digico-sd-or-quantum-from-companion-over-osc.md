@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["DiGiCo", "OSC", "Bitfocus Companion"]
 difficulty: Advanced
 source_url: https://github.com/bitfocus/companion-module-digico-osc
-summary: "Companion's digico module 2.0.1 listens on UDP 7001 and transmits to UDP 7000. /Input_Channels/1/fader is a level from -150 to 10 dB."
+summary: "Companion digico 2.0.1 listens on UDP 7001 and sends to UDP 7000. Add the computer on the console as a DiGiCo Pad. Fader range is -150 to 10 dB."
 ---
 
 ## What it does

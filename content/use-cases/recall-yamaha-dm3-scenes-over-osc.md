@@ -6,7 +6,7 @@ tools: ["Yamaha DM3", "OSC", "UDP"]
 difficulty: Intermediate
 source_url: https://usa.yamaha.com/files/download/other_assets/2/2063222/DM3_osc_specs_v100_en.pdf
 labels: ["Commercial product"]
-summary: "DM3 OSC spec 1.0.0 sends UDP to port 49900. Fader value 0 is 0.00 dB and -32768 is -infinity. ssrecall_ex scene_a 5 recalls scene A05."
+summary: "DM3 OSC spec 1.0.0 sends UDP to port 49900. Up to four controllers can connect. ssrecall_ex scene_a 5 recalls scene A05. Fader value 0 is 0.00 dB."
 ---
 
 ## What it does

@@ -5,7 +5,7 @@ category: "LED/Video"
 tools: ["Dataton WATCHOUT", "OSC"]
 difficulty: Intermediate
 source_url: https://docs.dataton.com/guide/watchout/external-control/osc-protocol.html
-summary: "WATCHOUT 7 listens for OSC on UDP 8000 and TCP 8001, plays or stops a timeline by id, and maps any other address onto a show variable."
+summary: "WATCHOUT 7 listens for OSC on UDP 8000 and TCP 8001. /wo/play/1 starts timeline 1, and any other address maps to a show variable. Bundles are not supported."
 ---
 
 ## What it does

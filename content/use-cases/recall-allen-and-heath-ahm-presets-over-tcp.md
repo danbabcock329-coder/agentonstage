@@ -6,7 +6,7 @@ tools: ["Allen & Heath AHM", "MIDI"]
 difficulty: Advanced
 source_url: https://www.allen-heath.com/content/uploads/2024/10/AHM-TCP-Protocol-V1.5.pdf
 labels: ["Commercial product"]
-summary: "Allen & Heath AHM TCP protocol V1.5 carries MIDI on port 51325, or TLS on 51327, for mutes, levels, and recall of one of 500 presets."
+summary: "Allen & Heath AHM TCP protocol V1.5 carries MIDI on port 51325, or TLS on 51327. A matching TLS login replies AuthOK, then one of 500 presets can be recalled."
 ---
 
 ## What it does
