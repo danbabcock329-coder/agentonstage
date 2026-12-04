@@ -6,7 +6,7 @@ tools: ["Interactive Technologies CueServer", "UDP", "HTTP"]
 difficulty: Intermediate
 source_url: https://docs.interactive-online.com/cs2/1.0/en/topic/cuescript-via-udp
 labels: ["Commercial product"]
-summary: "CueServer 2 takes CueScript on UDP port 52737. Unicast Cue 1 Go runs cue 1. Multicast 239.255.204.2 reaches every CueServer on the LAN."
+summary: "CueServer 2 takes CueScript on UDP 52737. Unicast Cue 1 Go runs cue 1, and Q1G is the short form. Multicast 239.255.204.2 reaches every CueServer on the LAN."
 ---
 
 ## What it does

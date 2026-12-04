@@ -6,7 +6,7 @@ tools: ["LightFactory", "Telnet"]
 difficulty: Intermediate
 source_url: https://www.lightfactory.net/download/LightFactory2_User_Guide.pdf
 labels: ["Commercial product"]
-summary: "LightFactory's Telnet command line binds to port 3100 unless you change it. goto 7 runs cue 7 in the master playback. Go runs the next cue."
+summary: "LightFactory's Telnet command line is On by default and binds to port 3100 unless you change it. goto 7 runs cue 7 in the master playback. Go runs the next cue."
 ---
 
 ## What it does

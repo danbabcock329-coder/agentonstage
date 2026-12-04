@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["xSchedule", "HTTP"]
 difficulty: Intermediate
 source_url: https://github.com/xLightsSequencer/xLights/blob/master/documentation/xSchedule%20API%20Documentation.txt
-summary: "xSchedule's web API plays a named playlist. GetPlayingStatus reports Idle, Paused, or Playing, and whether output is going to the lights."
+summary: "xSchedule's web API plays a named playlist to E1.31, Art-Net, DDP, or DMX. GetPlayingStatus reports Idle, Paused, or Playing. The API document prints no port."
 ---
 
 ## What it does

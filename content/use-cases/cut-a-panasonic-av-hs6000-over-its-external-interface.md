@@ -6,7 +6,7 @@ tools: ["Panasonic AV-HS6000", "TCP"]
 difficulty: Intermediate
 source_url: https://eww.pass.panasonic.co.jp/pro-av/support/dload/hs6000_3ext/AV-HS6000%20external%20IF_protocol-E.pdf
 labels: ["Commercial product"]
-summary: "AV-HS6000 spec 1.07 takes STX-framed commands on TCP 62000. SBUS:01:01 selects SDI IN1 on ME1PGM, and the switcher replies ABUS:01:01."
+summary: "AV-HS6000 spec 1.07 takes STX-framed commands on TCP 62000. The factory IP is 192.168.0.5. SBUS:01:01 selects SDI IN1 on ME1PGM and the reply is ABUS:01:01."
 ---
 
 ## What it does

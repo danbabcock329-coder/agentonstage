@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import StackBuilder from "@/components/StackBuilder";
-import { FEED_PATH, getAll } from "@/lib/content";
+import { FEED_PATH, SITE_URL, getAll } from "@/lib/content";
 import { rigCards, rigSlots } from "@/lib/rig";
 
 const title="Build a stack";
@@ -9,7 +9,10 @@ export const metadata: Metadata={title,description,alternates:{canonical:"/rig",
 
 export default function RigPage(){
   const all=getAll();
+  const url=`${SITE_URL}/rig`;
+  const ld={"@context":"https://schema.org","@type":"WebPage",name:title,description,url};
   return (<>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/>
     <h1>Build a stack</h1>
     <p>Pick a lighting desk, a video switcher, and an audio console. Companion, QLab, and a media server or TouchDesigner are optional. Matches are the use cases whose tool tags include what you picked.</p>
     <p className="notice">Test on a non-show rig first.</p>

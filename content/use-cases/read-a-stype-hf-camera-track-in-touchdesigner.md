@@ -6,7 +6,7 @@ tools: ["TouchDesigner", "Stype HF"]
 difficulty: Intermediate
 source_url: https://docs.derivative.ca/Stype_In_CHOP
 labels: ["Commercial product"]
-summary: "TouchDesigner Pro's Stype In CHOP reads Stype HF on UDP 6301. Channels include camera position, rotation, fov, zoom, focus, and k1 k2."
+summary: "TouchDesigner Pro's Stype In CHOP reads Stype HF. Default port is UDP 6301. Protocol can be UDP, multicast, or UDT. Channels include position, rotation, fov."
 ---
 
 ## What it does

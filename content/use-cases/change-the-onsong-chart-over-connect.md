@@ -6,7 +6,7 @@ tools: ["OnSong", "HTTP"]
 difficulty: Intermediate
 source_url: https://apps.onsongapp.com/developers/connect/api/
 labels: ["Commercial product"]
-summary: "OnSong Connect is HTTP, discovered on port 5076. GET /api/<token>/ping returns a pong time. POST /api/<token>/state changes the open chart."
+summary: "OnSong Connect is HTTP on port 5076. GET /api/<token>/ping returns a pong. POST /api/<token>/state changes the chart. The token is 32 characters or more."
 ---
 
 ## What it does

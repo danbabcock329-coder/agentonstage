@@ -6,7 +6,7 @@ tools: ["SpinetiX", "JSON-RPC"]
 difficulty: Intermediate
 source_url: https://support.spinetix.com/wiki/RPC_API
 labels: ["Commercial product"]
-summary: "POST one JSON-RPC call to a SpinetiX player's /rpc path. get_info returns model and firmware. add_pull_action publishes a project listing."
+summary: "POST a JSON-RPC call to a SpinetiX /rpc path, firmware 2.2.1. get_info returns model and firmware. add_pull_action publishes a project. Missing login is 401."
 ---
 
 ## What it does

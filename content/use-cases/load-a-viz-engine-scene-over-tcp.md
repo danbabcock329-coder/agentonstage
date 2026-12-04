@@ -6,7 +6,7 @@ tools: ["Vizrt Viz Engine", "TCP"]
 difficulty: Intermediate
 source_url: https://documentation.vizrt.com/viz-engine-guide/5.6/Communicating_with_Viz_Engine.html
 labels: ["Commercial product"]
-summary: "Viz Engine takes raw TCP on port 6100. MYID123 MAIN VERSION is the version query. The connection table ends a command with a null byte."
+summary: "Viz Engine takes raw TCP on port 6100, up to 255 sockets. MYID123 MAIN VERSION is the version query. A command with no trailing null byte is never processed."
 ---
 
 ## What it does

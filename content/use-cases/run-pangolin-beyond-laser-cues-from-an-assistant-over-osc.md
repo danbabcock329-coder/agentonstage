@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["Pangolin BEYOND", "OSC", "MCP"]
 difficulty: Advanced
 source_url: https://github.com/drohi-r/beyond-mcp
-summary: "An MCP server sends Pangolin BEYOND cues, zones, brightness, and safety limiters over OSC, with lab, show-safe, and read-only profiles."
+summary: "An MCP server exposes 117 Pangolin BEYOND tools over UDP OSC, including cues and safety limiters. The default profile is lab, and a send has no acknowledgement."
 ---
 
 ## What it does

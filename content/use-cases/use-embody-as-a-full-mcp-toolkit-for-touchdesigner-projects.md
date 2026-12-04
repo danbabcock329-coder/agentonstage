@@ -5,7 +5,7 @@ category: "TouchDesigner"
 tools: ["TouchDesigner", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/dylanroscover/Embody
-summary: "Embody packages a broad set of MCP tools for TouchDesigner, giving an agent structured access to operators, parameters and project files."
+summary: "Embody packages MCP tools for TouchDesigner operators, parameters, and project files. The setup wizard applies nothing until its final step."
 ---
 
 ## What it does

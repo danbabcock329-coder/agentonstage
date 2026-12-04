@@ -6,7 +6,7 @@ tools: ["Christie Inspire", "TCP"]
 difficulty: Intermediate
 source_url: https://www.christiedigital.com/globalassets/resources/public/020-103542-03-Christie-LIT-TECH-REF-Inspire-Series-API.pdf
 labels: ["Commercial product"]
-summary: "Christie Inspire serial commands on TCP 3002 let a client read power, shutter, and input on the DWU760, 860, and 960 before it changes one."
+summary: "Christie Inspire commands on TCP 3002 read power, shutter, and input on the DWU760, 860, 960. (PWR1) is power-on. (PWR?) is answered with an exclamation mark."
 ---
 
 ## What it does
