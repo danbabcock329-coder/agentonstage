@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["Hog 4", "OSC"]
 difficulty: Intermediate
 source_url: https://www.etcconnect.com/webdocs/Controls/HOG/HTML/en/sect-osc_mappings.htm
-summary: "Hog 4 OS publishes OSC paths for cuelists, scenes, macros, front-panel keys, and the grand master. That list is the command set to send."
+summary: "Hog 4 OS publishes OSC for cuelists, scenes, macros, keys, and the grand master. Section 22.1 says input works on every Hog 4 console, including Hog 4 PC."
 ---
 
 ## What it does

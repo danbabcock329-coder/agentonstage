@@ -6,7 +6,7 @@ tools: ["Singular.live", "HTTP"]
 difficulty: Intermediate
 source_url: https://developer.singular.live/rest-api/api-reference/send-data-to-a-control-app/update-a-control-apps-animation-state
 labels: ["Commercial product"]
-summary: "PATCH controlapps/{token}/control sets a sub-composition to In, Out1, or Out2. POST /command with TakeOutAllOutput takes every overlay out."
+summary: "PATCH controlapps/{token}/control sets a sub-composition to In, Out1, or Out2. The token needs no other auth. TakeOutAllOutput takes every overlay out."
 ---
 
 ## What it does

@@ -6,7 +6,7 @@ tools: ["Modulo Kinetic", "WebSocket", "JSON-RPC"]
 difficulty: Intermediate
 source_url: https://support.modulo-pi.com/modulo-kinetic-manual/v6/en/topic/websocket-external-control-protocol
 labels: ["Commercial product"]
-summary: "Modulo Kinetic Designer can host a JSON-RPC WebSocket. An assistant lists tasks, enables one by UUID, and launches it with doaction.task."
+summary: "Modulo Kinetic Designer hosts a JSON-RPC 2.0 WebSocket from Project settings. An assistant lists tasks, enables one by UUID, and launches it with doaction.task."
 ---
 
 ## What it does

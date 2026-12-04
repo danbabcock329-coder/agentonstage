@@ -6,7 +6,7 @@ tools: ["Ross Ultrix", "RossTalk", "TCP"]
 difficulty: Intermediate
 source_url: https://documentation.rossvideo.com/files/Manuals/Routers/Ultrix/User%20Guides/Ultrix%20User%20Guide%20%282101DR-004%29.pdf
 labels: ["Commercial product"]
-summary: "Ultrix RossTalk listens on TCP 7788, CR/LF terminated. The guide's take is XPT I:7 D:2 S:1 L:1,3,5,12-16. Omit L and every level follows."
+summary: "Ultrix RossTalk listens on TCP 7788, CR/LF terminated. The guide's take is XPT I:7 D:2 S:1 L:1,3,5,12-16. Omit L and every level follows that source."
 ---
 
 ## What it does

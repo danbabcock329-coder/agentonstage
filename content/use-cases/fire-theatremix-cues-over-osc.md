@@ -6,7 +6,7 @@ tools: ["TheatreMix", "OSC"]
 difficulty: Intermediate
 source_url: https://theatremix.com/features
 labels: ["Commercial product"]
-summary: "TheatreMix listens on UDP 32000. /go fires the next cue and /jump takes a cue number. /subscribe reports cue fires to at most five clients."
+summary: "TheatreMix's OSC server listens on UDP 32000. /go fires the next cue and /jump takes a cue number. /subscribe reports cue fires to at most five clients."
 ---
 
 ## What it does

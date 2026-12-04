@@ -6,7 +6,7 @@ tools: ["Lectrosonics DR", "TCP"]
 difficulty: Intermediate
 source_url: https://www.lectrosonics.com/wdsupport/WebHelp/dr/protocol/dr_cmd_proto.html
 labels: ["Commercial product"]
-summary: "A Lectrosonics DR's factory primary TCP port is 4080. !txstat(1)? plus a carriage return returns an 8-integer transmitter status array."
+summary: "A Lectrosonics DR factory primary TCP port is 4080. Secondary is the next number. !txstat(1)? plus a carriage return returns an 8-integer transmitter status."
 ---
 
 ## What it does

@@ -6,7 +6,7 @@ tools: ["Lutron", "QSE-CI-NWK-E", "Telnet"]
 difficulty: Intermediate
 source_url: https://assets.lutron.com/a/documents/040249.pdf
 labels: ["Commercial product"]
-summary: "A Lutron QSE-CI-NWK-E takes the integration protocol on Telnet port 23. Query a zone, then set one level and fade, and read the level back."
+summary: "A Lutron QSE-CI-NWK-E takes the integration protocol on Telnet port 23. A line starts with # or ?, uses commas, and ends with CR LF. Then read the level back."
 ---
 
 ## What it does

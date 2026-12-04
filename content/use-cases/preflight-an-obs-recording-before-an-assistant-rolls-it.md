@@ -5,7 +5,7 @@ category: "LED/Video"
 tools: ["OBS Studio", "obs-websocket", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/Tom-R-Main/OBS-MCP
-summary: "OBS MCP exposes the OBS WebSocket v5 surface, including a recording preflight and a short checked take, and can start in a read-only mode."
+summary: "OBS MCP exposes 171 OBS WebSocket v5 tools, including a recording preflight and a checked take. It loads no plugin, and it can start read-only."
 ---
 
 ## What it does

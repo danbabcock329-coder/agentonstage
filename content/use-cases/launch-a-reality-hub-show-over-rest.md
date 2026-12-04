@@ -6,7 +6,7 @@ tools: ["Reality Hub", "REST"]
 difficulty: Intermediate
 source_url: https://docs.zerodensity.io/reality-5.8/reality-hub-developers-guide/rest-api
 labels: ["Commercial product"]
-summary: "Reality Hub 5.8 starts a show with PUT /api/rest/v1/launcher/{id}/launch. Mode defaults to live. Send X-API-Key. A missing key returns 401."
+summary: "Reality Hub 5.8 launches with PUT /api/rest/v1/launcher/{id}/launch. The example base is http://localhost, with no extra port. Send X-API-Key or get a 401."
 ---
 
 ## What it does

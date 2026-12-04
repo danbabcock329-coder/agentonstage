@@ -6,7 +6,7 @@ tools: ["L-ISA", "OSC", "Bitfocus Companion"]
 difficulty: Intermediate
 source_url: https://github.com/Ethereotek/companion-module-l-acoustics-l-isa
 labels: ["Experimental"]
-summary: "Unofficial Companion module 0.0.2 sends L-ISA OSC to UDP port 8880. /ext/src/1/p sets source 1 pan, and /ext/snap/1/f fires snapshot 1."
+summary: "Unofficial module 0.0.2 sends L-ISA OSC. Default is UDP 8880, and TCP is listed. /ext/src/1/p sets source 1 pan, and /ext/snap/1/f fires snapshot 1."
 ---
 
 ## What it does

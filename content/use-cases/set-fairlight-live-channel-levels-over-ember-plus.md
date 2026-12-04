@@ -6,7 +6,7 @@ tools: ["Blackmagic Fairlight Live", "Ember+"]
 difficulty: Intermediate
 source_url: https://documents.blackmagicdesign.com/UserManuals/FairlightLiveManual.pdf
 labels: ["Commercial product"]
-summary: "The October 2026 Fairlight Live manual advertises Ember+ as _ember._tcp. channel/channel1/level is the fader in dB, from -100.0 to 10.0."
+summary: "October 2026 Fairlight Live manual advertises Ember+ as _ember._tcp. Enable it in Show Settings. channel/channel1/level is the fader in dB, from -100.0 to 10.0."
 ---
 
 ## What it does

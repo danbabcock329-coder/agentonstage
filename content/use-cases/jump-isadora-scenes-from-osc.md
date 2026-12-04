@@ -6,7 +6,7 @@ tools: ["Isadora", "OSC"]
 difficulty: Intermediate
 source_url: https://support.troikatronix.com/support/solutions/articles/13000072174-triggering-cues-in-isadora-from-qlab
 labels: ["Commercial product"]
-summary: "Isadora listens on port 1234 for /isadora/1 through /isadora/99. An OSC Listener on that channel can jump to the next scene, with a fade."
+summary: "Isadora listens on port 1234 for /isadora/1 through /isadora/99. The name uses a small i. Every message needs an argument, or Isadora will not see the trigger."
 ---
 
 ## What it does
