@@ -1,5 +1,5 @@
 ---
-title: "Build Unreal Engine scenes for virtual production with AI"
+title: "Build Unreal scenes for virtual production"
 slug: build-unreal-engine-scenes-for-virtual-production-with-ai
 category: "LED/Video"
 tools: ["Unreal Engine", "MCP"]
