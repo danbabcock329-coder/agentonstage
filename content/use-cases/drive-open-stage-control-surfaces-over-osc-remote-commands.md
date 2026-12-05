@@ -1,5 +1,5 @@
 ---
-title: "Drive Open Stage Control surfaces over OSC remote commands"
+title: "Drive Open Stage Control over remote OSC"
 slug: drive-open-stage-control-surfaces-over-osc-remote-commands
 category: "Show Control"
 tools: ["Open Stage Control", "OSC"]

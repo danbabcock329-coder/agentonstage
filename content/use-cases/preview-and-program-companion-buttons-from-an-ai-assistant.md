@@ -1,5 +1,5 @@
 ---
-title: "Preview and program Companion buttons from an AI assistant"
+title: "Preview Companion buttons from an assistant"
 slug: preview-and-program-companion-buttons-from-an-ai-assistant
 category: "Show Control"
 tools: ["Bitfocus Companion", "Stream Deck", "MCP"]

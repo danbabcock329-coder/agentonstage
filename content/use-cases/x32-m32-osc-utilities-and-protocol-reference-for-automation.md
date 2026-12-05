@@ -1,5 +1,5 @@
 ---
-title: "X32/M32 OSC utilities and protocol reference for automation"
+title: "X32 and M32 OSC utilities for automation"
 slug: x32-m32-osc-utilities-and-protocol-reference-for-automation
 category: "Audio"
 tools: ["Behringer X32", "Midas M32", "OSC"]

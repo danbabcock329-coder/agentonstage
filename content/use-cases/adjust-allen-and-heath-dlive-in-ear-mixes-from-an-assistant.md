@@ -1,5 +1,5 @@
 ---
-title: "Adjust Allen & Heath dLive in-ear mixes from an assistant"
+title: "Adjust dLive in-ear mixes from an assistant"
 slug: adjust-allen-and-heath-dlive-in-ear-mixes-from-an-assistant
 category: "Audio"
 tools: ["Allen & Heath dLive", "MCP"]
