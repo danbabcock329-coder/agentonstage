@@ -1,5 +1,5 @@
 ---
-title: "Drive MADRIX LED shows from an assistant over Remote HTTP"
+title: "Drive MADRIX LED shows over Remote HTTP"
 slug: drive-madrix-led-shows-from-an-assistant-over-remote-http
 category: "LED/Video"
 tools: ["MADRIX", "MCP"]

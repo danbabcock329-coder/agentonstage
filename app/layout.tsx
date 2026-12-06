@@ -8,7 +8,7 @@ const description="Sourced AI agent use cases for live events and stage tech, co
 export const viewport: Viewport = { themeColor: "#0b0d12" };
 export const metadata: Metadata = { metadataBase:new URL(SITE_URL), title:{default:"AgentOnStage: AI agent use cases for live events",template:"%s | AgentOnStage"}, description,
   alternates:{types:{"application/feed+json":FEED_PATH}},
-  openGraph:{type:"website",siteName:"AgentOnStage",title:"AgentOnStage: AI agent use cases for live events",description},
+  openGraph:{type:"website",url:"/",siteName:"AgentOnStage",title:"AgentOnStage: AI agent use cases for live events",description},
   twitter:{card:"summary_large_image",title:"AgentOnStage: AI agent use cases for live events",description} };
 export default function RootLayout({children}:{children:React.ReactNode}){
   const cues=toCues(getAll());
