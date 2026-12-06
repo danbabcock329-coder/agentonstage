@@ -1,5 +1,5 @@
 ---
-title: "Control a Behringer X32 or Midas M32 from an AI assistant"
+title: "Control a Behringer X32 or Midas M32 over MCP"
 slug: control-a-behringer-x32-or-midas-m32-from-an-ai-assistant
 category: "Audio"
 tools: ["Behringer X32", "Midas M32", "OSC", "MCP"]

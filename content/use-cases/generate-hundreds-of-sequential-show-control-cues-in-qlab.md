@@ -1,5 +1,5 @@
 ---
-title: "Generate hundreds of sequential show control cues in QLab"
+title: "Batch hundreds of show control cues in QLab"
 slug: generate-hundreds-of-sequential-show-control-cues-in-qlab
 category: "Show Control"
 tools: ["QLab", "AppleScript", "OSC", "MIDI/MSC"]

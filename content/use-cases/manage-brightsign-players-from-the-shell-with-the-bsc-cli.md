@@ -1,5 +1,5 @@
 ---
-title: "Manage BrightSign players from the shell with the bsc CLI"
+title: "Manage BrightSign players with the bsc CLI"
 slug: manage-brightsign-players-from-the-shell-with-the-bsc-cli
 category: "LED/Video"
 tools: ["BrightSign", "bsc", "BSN.cloud"]
