@@ -1,5 +1,5 @@
 ---
-title: "Start and stop Epiphan Pearl recordings over the REST API"
+title: "Start and stop an Epiphan Pearl over REST"
 slug: start-and-stop-epiphan-pearl-recordings-over-the-rest-api
 category: "LED/Video"
 tools: ["Epiphan Pearl", "HTTP"]

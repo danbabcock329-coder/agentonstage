@@ -1,5 +1,5 @@
 ---
-title: "Run Pangolin BEYOND laser cues from an assistant over OSC"
+title: "Run Pangolin BEYOND laser cues over OSC"
 slug: run-pangolin-beyond-laser-cues-from-an-assistant-over-osc
 category: "Lighting"
 tools: ["Pangolin BEYOND", "OSC", "MCP"]

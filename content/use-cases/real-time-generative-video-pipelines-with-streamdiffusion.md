@@ -1,5 +1,5 @@
 ---
-title: "Real-time generative video pipelines with StreamDiffusion"
+title: "Generative video pipelines with StreamDiffusion"
 slug: real-time-generative-video-pipelines-with-streamdiffusion
 category: "LED/Video"
 tools: ["StreamDiffusion", "NVIDIA GPU"]
