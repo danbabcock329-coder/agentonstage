@@ -1,5 +1,5 @@
 ---
-title: "Trigger Stream Deck actions by voice with NVIDIA G-Assist"
+title: "Voice-trigger Stream Deck actions with G-Assist"
 slug: trigger-stream-deck-actions-by-voice-with-nvidia-g-assist
 category: "Show Control"
 tools: ["Elgato Stream Deck", "NVIDIA Project G-Assist", "MCP"]
