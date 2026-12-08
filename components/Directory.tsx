@@ -1,25 +1,68 @@
 "use client";
-import { useEffect, useState } from "react";
-import UseCaseCard, { type CardItem } from "./UseCaseCard";
 
-export default function Directory({items,children}:{items:CardItem[];children:React.ReactNode}){
-  const [q,setQ]=useState("");
-  useEffect(()=>{
-    const fromUrl=new URLSearchParams(window.location.search).get("q")??"";
-    if(fromUrl) setQ(fromUrl);
-  },[]);
-  const ql=q.trim().toLowerCase();
-  const shown=ql?items.filter(item=>`${item.title} ${item.summary} ${item.tools.join(" ")} ${item.difficulty} ${item.category}`.toLowerCase().includes(ql)):items;
-  function update(value:string){
-    setQ(value);
-    const next=value.trim()?`/?q=${encodeURIComponent(value.trim())}`:"/";
-    window.history.replaceState(null,"",next);
-  }
-  return (<>
-    <input className="search" type="search" aria-label="Search" placeholder="Search use cases, tools (X32, QLab, Resolume…)" value={q} onChange={e=>update(e.target.value)}/>
-    {ql?null:children}
-    <h2 id="directory">{ql?"Search results":"All use cases"}</h2>
-    <p>{shown.length} use cases</p>
-    {shown.map(item=><UseCaseCard key={item.slug} item={item}/>)}
-  </>);
+import { useEffect, useRef, type ReactNode } from "react";
+import FilterControls, { ProtocolSpotlight } from "./FilterControls";
+import type { CardItem } from "./UseCaseCard";
+import CardList from "./CardList";
+import { matches, useDirectoryFilters } from "./useDirectoryFilters";
+import { groupProtocols } from "@/lib/visual";
+
+const LEVELS = ["Beginner", "Intermediate", "Advanced"];
+
+export default function Directory({
+  items,
+  spotlight,
+  children,
+}: {
+  items: CardItem[];
+  spotlight: { id: string; count: number }[];
+  children: ReactNode;
+}) {
+  const { filters, update, clear, active } = useDirectoryFilters();
+  const scrolled = useRef(false);
+  const grouped = groupProtocols(items.map((item) => item.protocols));
+  const shown = items.filter((item) => matches(item, filters));
+  const categories = [...new Set(items.map((item) => item.category))].map((name) => ({
+    name,
+    count: items.filter((item) => item.category === name).length,
+  }));
+  const levels = LEVELS.filter((name) => items.some((item) => item.difficulty === name)).map((name) => ({
+    name,
+    count: items.filter((item) => item.difficulty === name).length,
+  }));
+
+  useEffect(() => {
+    if (scrolled.current || window.location.hash !== "#directory") return;
+    if (!active && !filters.protocol) return;
+    scrolled.current = true;
+    document.getElementById("directory")?.scrollIntoView();
+  }, [active, filters.protocol, filters.q, filters.category, filters.level]);
+
+  return (
+    <>
+      <ProtocolSpotlight
+        items={spotlight}
+        active={filters.protocol}
+        onPick={(id) => update({ protocol: filters.protocol.toLowerCase() === id.toLowerCase() ? "" : id })}
+      />
+      <FilterControls
+        q={filters.q}
+        category={filters.category}
+        protocol={filters.protocol}
+        level={filters.level}
+        categories={categories}
+        protocols={grouped.head.map((id) => ({ id, count: grouped.counts.get(id) ?? 0 }))}
+        moreProtocols={grouped.tail.map((id) => ({ id, count: grouped.counts.get(id) ?? 0 }))}
+        levels={levels}
+        onChange={update}
+      />
+      {active ? null : children}
+      <div className="section-head">
+        <h2 id="directory">{active ? "Matching use cases" : "All use cases"}</h2>
+      </div>
+      <p className="result-line" aria-live="polite">{shown.length} use {shown.length === 1 ? "case" : "cases"}{active ? ` of ${items.length}` : ""}</p>
+      {shown.length === 0 && <p className="empty">No use cases match these filters. <button type="button" onClick={clear}>Clear filters</button></p>}
+      <CardList items={shown} />
+    </>
+  );
 }

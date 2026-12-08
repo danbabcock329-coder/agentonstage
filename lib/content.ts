@@ -3,6 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import { marked } from "marked";
 import { gitFileDates } from "./git-dates";
+import { portsIn, protocolsFor } from "./visual";
 
 export const CATEGORIES = ["Show Control","LED/Video","Audio","Lighting","TouchDesigner","Production Ops"] as const;
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || "https://agentonstage.com";
@@ -20,7 +21,7 @@ export const CATEGORY_HUBS = [
 export type CategoryHub = (typeof CATEGORY_HUBS)[number];
 export type RigPhoto = { src:string; alt:string; caption?:string };
 export type UseCase = { tested_on_rig?:string; rig?:string; rig_photos?:RigPhoto[]; title:string; slug:string; category:string; tools:string[]; difficulty:string; labels?:string[]; source_url:string; summary:string; body:string };
-export type CardFields = { title:string; slug:string; category:string; tools:string[]; difficulty:string; summary:string; labels?:string[]; tested_on_rig?:string; rig_photos?:{src:string;alt:string}[] };
+export type CardFields = { title:string; slug:string; category:string; categoryHref:string; tools:string[]; difficulty:string; summary:string; labels?:string[]; tested_on_rig?:string; rig_photos?:{src:string;alt:string}[]; protocols:string[]; ports:string[] };
 export type Cue = { slug:string; weight:number; hub:string };
 
 const DIR = path.join(process.cwd(),"content/use-cases");
@@ -46,9 +47,11 @@ export function categoryPath(category:string){
 
 export function cardFields(useCase:UseCase): CardFields {
   return {
-    title:useCase.title, slug:useCase.slug, category:useCase.category, tools:useCase.tools,
+    title:useCase.title, slug:useCase.slug, category:useCase.category, categoryHref:categoryPath(useCase.category), tools:useCase.tools,
     difficulty:useCase.difficulty, summary:useCase.summary, labels:useCase.labels, tested_on_rig:useCase.tested_on_rig,
     rig_photos:useCase.rig_photos?.map(({src,alt})=>({src,alt})),
+    protocols:protocolsFor(useCase.tools),
+    ports:portsIn(`${useCase.summary}\n${useCase.body}`),
   };
 }
 

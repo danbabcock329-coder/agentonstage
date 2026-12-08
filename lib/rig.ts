@@ -1,7 +1,8 @@
 import type { UseCase } from "./content";
+import { portsIn, protocolsFor } from "./visual";
 
 export type RigSlot = { id:string; label:string; optional?:boolean; options:string[] };
-export type RigCard = { title:string; slug:string; summary:string; tools:string[]; category:string; tested:boolean };
+export type RigCard = { title:string; slug:string; summary:string; tools:string[]; category:string; tested:boolean; protocols:string[]; ports:string[] };
 
 const LIGHTING_DESKS = [
   "Avolites Titan","ChamSys MagicQ","ChamSys QuickQ","D::Light","DMXDesktop","DmxControlPro3",
@@ -53,5 +54,7 @@ export function rigCards(all:UseCase[]): RigCard[] {
   return all.map(useCase=>({
     title:useCase.title, slug:useCase.slug, summary:useCase.summary, tools:useCase.tools,
     category:useCase.category, tested:Boolean(useCase.tested_on_rig),
+    protocols:protocolsFor(useCase.tools),
+    ports:portsIn(`${useCase.summary}\n${useCase.body}`),
   }));
 }

@@ -6,5 +6,6 @@ const tiers=[{name:"Featured listing",desc:"Your tool pinned at the top of a cat
 export default function Sponsor(){
   const url=`${SITE_URL}/sponsor`;
   const ld={"@context":"https://schema.org","@type":"WebPage",name:title,description,url};
-  return (<><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/><h1>Sponsor AgentOnStage</h1><p>Reach AV, live-event and stage-tech pros who are adopting AI agents.</p>
-  {tiers.map(t=><div className="card" key={t.name}><h2>{t.name}</h2><p>{t.desc}</p>{t.link?<a href={t.link}>Book with Stripe →</a>:<em>Booking opens soon.</em>}</div>)}</>); }
+  return (<><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/>
+  <header className="page-hero"><p className="kicker">Partners</p><h1>Sponsor AgentOnStage</h1><p>Reach AV, live-event and stage-tech pros who are adopting AI agents.</p></header>
+  <div className="tiers">{tiers.map(t=><div className="card tier" key={t.name}><h2>{t.name}</h2><p>{t.desc}</p>{t.link?<a href={t.link}>Book with Stripe →</a>:<em>Booking opens soon.</em>}</div>)}</div></>); }
