@@ -5,5 +5,6 @@ export const metadata={title,description,alternates:{canonical:"/submit",types:{
 export default function Submit(){ const url=process.env.NEXT_PUBLIC_SUBMIT_URL;
   const pageUrl=`${SITE_URL}/submit`;
   const ld={"@context":"https://schema.org","@type":"WebPage",name:title,description,url:pageUrl};
-  return (<><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/><h1>Submit a use case</h1><p>Send us a real AI or agent workflow you've used in live events. Include a public source link (repo, video, post or docs), the tools involved, and a few sentences on how it works. Every entry is reviewed and needs a verifiable source.</p>
-  {url?<a href={url}>Open the submission form →</a>:<p><em>The submission form is coming soon.</em></p>}</>); }
+  return (<><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/>
+  <header className="page-hero"><p className="kicker">Contribute</p><h1>Submit a use case</h1><p>Send us a real AI or agent workflow you've used in live events. Include a public source link (repo, video, post or docs), the tools involved, and a few sentences on how it works. Every entry is reviewed and needs a verifiable source.</p>
+  {url?<a className="ghost" href={url}>Open the submission form →</a>:<p><em className="status">The submission form is coming soon.</em></p>}</header></>); }

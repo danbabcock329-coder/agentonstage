@@ -1,2 +1,9 @@
 /** @type {import('next').NextConfig} */
-export default { reactStrictMode: true };
+const nextConfig = {
+  reactStrictMode: true,
+  outputFileTracingIncludes: {
+    "/og/[slug]": ["./content/use-cases/**/*"],
+  },
+};
+
+export default nextConfig;

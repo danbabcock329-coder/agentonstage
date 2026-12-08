@@ -6,31 +6,10 @@ export const contentType = "image/png";
 export default function AppleIcon() {
   return new ImageResponse(
     (
-      <div
-        style={{
-          width: "100%",
-          height: "100%",
-          display: "flex",
-          alignItems: "center",
-          justifyContent: "center",
-          backgroundColor: "#0b0d12",
-        }}
-      >
-        <div
-          style={{
-            width: 120,
-            height: 120,
-            borderRadius: 28,
-            backgroundColor: "#3ddc84",
-            color: "#04140c",
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "center",
-            fontSize: 48,
-            fontWeight: 700,
-          }}
-        >
-          GO
+      <div style={{ width: "100%", height: "100%", display: "flex", alignItems: "center", justifyContent: "center", backgroundColor: "#08090e" }}>
+        <div style={{ width: 140, height: 140, borderRadius: 32, backgroundColor: "#141924", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ width: 64, height: 36, backgroundColor: "#ffb020", display: "flex", marginBottom: 18 }} />
+          <div style={{ width: 72, height: 8, backgroundColor: "#67e3ff", marginTop: 16, display: "flex" }} />
         </div>
       </div>
     ),

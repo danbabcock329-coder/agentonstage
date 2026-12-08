@@ -1,5 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="7" fill="#0b0d12"/>
-  <rect x="5" y="5" width="22" height="22" rx="5" fill="#3ddc84"/>
-  <text x="16" y="21" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" font-weight="700" fill="#04140c">GO</text>
+  <rect width="32" height="32" rx="8" fill="#141924"/>
+  <path d="M7 6.5h18l-2.2 6.2H9.2L7 6.5z" fill="#ffb020"/>
+  <path d="M10.2 12.7h11.6L16 25.2 10.2 12.7z" fill="#ffb020" opacity="0.38"/>
+  <path d="M6 27.2h20" stroke="#67e3ff" stroke-width="1.6" stroke-linecap="round"/>
+  <rect x="22.2" y="21.6" width="5" height="5" rx="1.1" fill="#3ddc84"/>
 </svg>

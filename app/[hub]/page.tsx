@@ -1,8 +1,10 @@
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import GoButton from "@/components/GoButton";
-import UseCaseCard from "@/components/UseCaseCard";
+import CategoryArt from "@/components/CategoryArt";
+import ListFilter from "@/components/ListFilter";
 import { CATEGORY_HUBS, FEED_PATH, SITE_URL, cardFields, getAll, hubBySlug, toCues } from "@/lib/content";
+import { categoryGel } from "@/lib/visual";
 
 export const dynamicParams=false;
 export function generateStaticParams(){ return CATEGORY_HUBS.map(hub=>({hub:hub.slug})); }
@@ -29,18 +31,18 @@ export default async function HubPage({params}:{params:Promise<{hub:string}>}){
   const ld={"@context":"https://schema.org","@type":"CollectionPage",name:title,description:hub.intro,url,mainEntity:{"@type":"ItemList",numberOfItems:ordered.length,itemListElement:ordered.map((useCase,index)=>({"@type":"ListItem",position:index+1,name:useCase.title,url:`${SITE_URL}/use-cases/${useCase.slug}`}))}};
   return (<>
     <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/>
-    <header className="hero">
-      <h1>{title}</h1>
-      <p>{hub.intro}</p>
-      <p>{items.length} use cases</p>
-      <p className="hero-actions"><GoButton cues={toCues(items)} hub={hub.slug}/></p>
+    <header className="hero-hub" data-gel={categoryGel(hub.name)}>
+      <div className="hero-grid">
+        <div>
+          <p className="kicker">{hub.name}</p>
+          <h1>{title}</h1>
+          <p>{hub.intro}</p>
+          <p>{items.length} use cases</p>
+          <p className="hero-actions"><GoButton cues={toCues(items)} hub={hub.slug}/></p>
+        </div>
+        <CategoryArt category={hub.name} />
+      </div>
     </header>
-    {tested.length>0&&<section>
-      <h2>Tested on a real rig</h2>
-      {tested.map(useCase=><UseCaseCard key={useCase.slug} item={cardFields(useCase)} showPhotos/>)}
-    </section>}
-    <section>
-      {rest.map(useCase=><UseCaseCard key={useCase.slug} item={cardFields(useCase)}/>)}
-    </section>
+    <ListFilter items={ordered.map(cardFields)} />
   </>);
 }
