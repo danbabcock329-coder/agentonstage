@@ -104,5 +104,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: page.priority,
     };
   });
-  return [...staticEntries, ...hubs, ...rig, ...generated, ...useCases];
+  const indexModified = modified(dates, "app/use-cases/page.tsx");
+  const index: MetadataRoute.Sitemap = [{
+    url: `${SITE_URL}/use-cases`,
+    ...(indexModified ? { lastModified: indexModified } : {}),
+    changeFrequency: "weekly",
+    priority: 0.9,
+  }];
+  return [...staticEntries, ...index, ...hubs, ...rig, ...generated, ...useCases];
 }

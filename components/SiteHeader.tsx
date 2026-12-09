@@ -38,6 +38,7 @@ export default function SiteHeader({ cues, hubs }: { cues: Cue[]; hubs: { slug: 
         <div className="nav-go"><GoButton cues={cues} /></div>
         <div className="nav-links">
           <a href="/#directory">Directory</a>
+          <NavLink path={path} href="/use-cases">Use cases</NavLink>
           <NavLink path={path} href="/tested">Tested on a real rig</NavLink>
           <NavLink path={path} href="/rig">Rig</NavLink>
           <NavLink path={path} href="/submit">Submit</NavLink>
