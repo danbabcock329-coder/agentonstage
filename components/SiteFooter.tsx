@@ -8,6 +8,7 @@ export default function SiteFooter({ hubs }: { hubs: { slug: string; name: strin
         </div>
         <nav aria-label="Footer">
           <a href="/">Home</a>
+          <a href="/use-cases">All use cases</a>
           <a href="/tested">Tested on a real rig</a>
           <a href="/rig">Rig</a>
           <a href="/submit">Submit</a>
