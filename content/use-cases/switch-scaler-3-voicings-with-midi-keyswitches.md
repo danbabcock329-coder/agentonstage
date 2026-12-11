@@ -6,7 +6,7 @@ tools: ["Scaler 3", "MIDI"]
 difficulty: Intermediate
 source_url: https://downloads.scalermusic.com/Scaler-3_User_Guide.pdf
 labels: ["Commercial product"]
-summary: "Scaler 3 keyswitches start at C1 and toggle a bound section. On Variations, Dynamic is C1 and Drop 3 is G1, in the printed voicing order. Playback settings can turn them off."
+summary: "Scaler 3 keyswitches start at C1 and toggle a bound section. On Variations, Dynamic is C1 and Drop 3 is G1. Playback settings can turn them off."
 ---
 
 ## What it does

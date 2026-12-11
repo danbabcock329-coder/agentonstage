@@ -5,7 +5,7 @@ category: "TouchDesigner"
 tools: ["TDMCP Skills", "TDMCP", "TouchDesigner"]
 difficulty: Intermediate
 source_url: https://github.com/TouchDesigner/TDMCPSkills
-summary: "TDMCP Skills 1.4.4, released 3 December 2026, is 19 workflow skills for agents that already use Derivative's TDMCP. td-network-cleanup now lists annotations and deletes only the ones you say to replace."
+summary: "TDMCP Skills 1.4.4, released 3 December 2026, is 19 workflow skills for Derivative's TDMCP. Cleanup lists annotations and deletes only the ones you name."
 ---
 
 ## What it does

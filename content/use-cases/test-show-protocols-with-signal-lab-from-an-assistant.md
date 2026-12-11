@@ -5,7 +5,7 @@ category: "Show Control"
 tools: ["Signal Lab", "OSC", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/ProAnima/SignalLab
-summary: "Signal Lab's signallab mcp command lets an assistant send one OSC, UDP, HTTP, WebSocket or MQTT message, listen on a port, and run a checked experiment. The bundled templates point at 127.0.0.1."
+summary: "signallab mcp sends one OSC, UDP, HTTP, WebSocket, or MQTT message, listens on a port, and runs a checked experiment. Bundled templates point at 127.0.0.1."
 ---
 
 ## What it does

@@ -6,7 +6,7 @@ tools: ["Kontakt", "MIDI"]
 difficulty: Intermediate
 source_url: https://docs.native-instruments.com/pdf-guides/kontakt/Kontakt-7-8-manual-english.pdf
 labels: ["Commercial product"]
-summary: "A Kontakt instrument bank holds up to 128 instruments on one MIDI channel. The manual's example switches instruments with program change 2. CC 7 and CC 10 need the Controller option on."
+summary: "A Kontakt bank holds up to 128 instruments on one MIDI channel. Program change 2 is the manual's example. CC 7 and CC 10 need the Controller option on."
 ---
 
 ## What it does
