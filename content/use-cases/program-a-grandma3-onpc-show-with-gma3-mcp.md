@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["gma3-mcp", "grandMA3", "MCP"]
 difficulty: Advanced
 source_url: https://github.com/bdstark/gma3-mcp
-summary: "gma3-mcp is a Node.js MCP server plus a Lua bridge inside grandMA3 onPC. The bridge listens on 127.0.0.1 port 9800. The documented live check is onPC 2.5.1.0 on macOS."
+summary: "gma3-mcp is a Node.js MCP server plus a Lua bridge inside grandMA3 onPC on 127.0.0.1 port 9800. The documented live check is onPC 2.5.1.0 on macOS."
 ---
 
 ## What it does

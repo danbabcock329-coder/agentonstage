@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["Behringer X32", "Midas M32", "OSC", ".NET"]
 difficulty: Advanced
 source_url: https://github.com/CristianMoresi/M32LiveConsoleTool
-summary: "M32 Live Console Tool is an MIT-licensed app that holds channels at a target level, pulls gain down on confirmed clipping, and syncs delay FX to tempo. A built-in simulator lets you try it with no console."
+summary: "M32 Live Console Tool holds channels at a target level, pulls gain down on confirmed clipping, and syncs delay FX to tempo. Its simulator runs with no console."
 ---
 
 ## What it does

@@ -5,7 +5,7 @@ category: "LED/Video"
 tools: ["bmdctl", "Blackmagic ATEM", "Blackmagic HyperDeck", "Blackmagic Videohub", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/lucas-romanenko/bmdctl
-summary: "bmdctl drives ATEM, HyperDeck, Videohub and Ultimatte over their own protocols. Its MCP server has 22 command-group tools, plus list_hosts and wait_for_change. ATEM is UDP 9910."
+summary: "bmdctl drives ATEM, HyperDeck, Videohub, and Ultimatte. Its MCP server has 22 command-group tools, plus list_hosts and wait_for_change. ATEM is UDP 9910."
 ---
 
 ## What it does

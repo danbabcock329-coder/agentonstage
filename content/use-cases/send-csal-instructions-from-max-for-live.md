@@ -6,7 +6,7 @@ tools: ["CSAL", "Max for Live", "Ableton Live"]
 difficulty: Intermediate
 source_url: https://connorshafran.com/csal-remote-devices
 labels: ["Commercial product"]
-summary: "CSAL, Connor Shafran's Max for Live device, runs clip text such as < arm vox >. A remote device sends that text to [send toCSALdevice], without brackets. Needs Live 12.2 and Max 9."
+summary: "CSAL runs Max for Live clip text such as < arm vox >. A remote device sends that text to [send toCSALdevice], without brackets. Needs Live 12.2 and Max 9."
 ---
 
 ## What it does

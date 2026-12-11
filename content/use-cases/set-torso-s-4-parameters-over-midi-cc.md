@@ -6,7 +6,7 @@ tools: ["Torso S-4", "MIDI"]
 difficulty: Intermediate
 source_url: https://docs.torsoelectronics.com/s4/appendix/cc-mapping-and-midi-note-reference/
 labels: ["Commercial product"]
-summary: "Torso S-4 maps every parameter to MIDI CC when CC CONTROL is on, scaling 0–127 onto that parameter. MIX levels are channel 16, CC 46–49. Track channels default to 1–4."
+summary: "Torso S-4 maps every parameter to MIDI CC when CC CONTROL is on, scaling 0–127 onto that parameter. MIX levels are channel 16, CC 46–49."
 ---
 
 ## What it does

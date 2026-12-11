@@ -6,7 +6,7 @@ tools: ["Show Constructor", "grandMA3", "OSC"]
 difficulty: Intermediate
 source_url: https://www.constructorsuite.com/en/
 labels: ["Commercial product"]
-summary: "Show Constructor, out on Mac and Windows on 1 December 2026, turns a spoken or typed sentence into grandMA3 commands. A store waits for yes unless expert mode is on. The page's test desk is grandMA3 2.4.2."
+summary: "Show Constructor, Mac and Windows, 1 December 2026, turns a sentence into grandMA3 commands. A store waits for yes unless expert mode is on. Tested on 2.4.2."
 ---
 
 ## What it does

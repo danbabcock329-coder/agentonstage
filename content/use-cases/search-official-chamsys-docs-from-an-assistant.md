@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["chamsys-ai-kit", "ChamSys MagicQ", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/FoxyCTG21/chamsys-ai-kit
-summary: "chamsys-ai-kit builds a local SQLite index of official ChamSys manuals and serves it over MCP. The repo does not include the manuals. Sync downloads them for reference."
+summary: "chamsys-ai-kit builds a local SQLite index of official ChamSys manuals and serves it over MCP. The repo does not include the manuals. Sync downloads them."
 ---
 
 ## What it does

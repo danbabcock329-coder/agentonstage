@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["Behringer X32", "Behringer X-Air", "Behringer WING", "MCP", "Python"]
 difficulty: Advanced
 source_url: https://github.com/nathanrcast/osc-mixer-mcp
-summary: "osc-mixer-mcp detects the console family on connect and exposes one tool set for faders, sends, EQ, scenes and RTA. An IP allowlist and per-model OSC deny lists limit what a model can send."
+summary: "osc-mixer-mcp detects the console on connect and exposes faders, sends, EQ, scenes, and RTA. An IP allowlist and per-model OSC deny lists limit what it sends."
 ---
 
 ## What it does

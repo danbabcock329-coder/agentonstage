@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["Behringer X32", "Claude Code", "Python", "OSC"]
 difficulty: Advanced
 source_url: https://github.com/calebjedhugo/x32-control
-summary: "A small Python toolkit captures the full X32 state, reports EQ, gain-staging and masking issues, and offers a dry-run mode. A Claude Code skill chains the steps into mix passes."
+summary: "A Python toolkit captures the full X32 state and reports EQ, gain-staging, and masking issues, with a dry-run mode. A Claude Code skill chains the steps."
 ---
 
 ## What it does

@@ -6,7 +6,7 @@ tools: ["LuxDMX", "Art-Net", "sACN", "MCP"]
 difficulty: Intermediate
 labels: ["Commercial product", "Experimental"]
 source_url: https://github.com/raydeoliveira/luxdmx
-summary: "LuxDMX is a macOS and Linux CLI and stdio MCP server for Art-Net 4 on UDP 6454 and sACN on UDP 5568. Raw channel writes are free. Gel and multi-universe scene writes are the $29 Pro tier."
+summary: "LuxDMX is a macOS and Linux MCP server for Art-Net 4 on UDP 6454 and sACN on UDP 5568. Raw channel writes are free. Gel and multi-universe scenes are $29 Pro."
 ---
 
 ## What it does

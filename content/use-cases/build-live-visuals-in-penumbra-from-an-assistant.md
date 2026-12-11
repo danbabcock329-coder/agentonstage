@@ -6,7 +6,7 @@ tools: ["penumbra", "MCP", "Art-Net", "sACN", "OSC"]
 difficulty: Intermediate
 source_url: https://github.com/alexanderalber/penumbra
 labels: ["Experimental"]
-summary: "penumbra is a Rust live-visuals app. penumbra-cli mcp drives the running app over TCP 127.0.0.1 port 9880. The dj-visuals example follows Pro DJ Link, or the microphone when that link is absent."
+summary: "penumbra-cli mcp drives the app over TCP 127.0.0.1 port 9880. The dj-visuals example follows Pro DJ Link, or the microphone when that link is absent."
 ---
 
 ## What it does
