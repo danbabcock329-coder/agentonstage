@@ -4,6 +4,7 @@ import { useEffect, useState, type ReactNode } from "react";
 import { usePathname } from "next/navigation";
 import GoButton, { type Cue } from "./GoButton";
 import { BrandMark } from "./Icons";
+import SiteSearch from "./SiteSearch";
 
 function NavLink({ path, href, children }: { path: string; href: string; children: ReactNode }) {
   const on = path === href;
@@ -29,6 +30,7 @@ export default function SiteHeader({ cues, hubs }: { cues: Cue[]; hubs: { slug: 
           <BrandMark />
           <span className="brand-name">AgentOnStage</span>
         </a>
+        <SiteSearch />
         <div className="bar-go"><GoButton cues={cues} /></div>
         <button type="button" className="menu-toggle" aria-expanded={open} aria-controls="site-nav" onClick={() => setOpen((value) => !value)}>
           {open ? "Close" : "Menu"}
