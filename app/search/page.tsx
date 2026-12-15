@@ -1,12 +1,18 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import SearchResults from "@/components/SearchResults";
+import { FEED_PATH } from "@/lib/content";
+
+const title = "Search by name";
+const description = "Find AgentOnStage use cases, gear and downloads by name.";
 
 export const metadata: Metadata = {
-  title: "Search by name",
-  description: "Find AgentOnStage use cases, gear and downloads by name.",
-  alternates: { canonical: "/search" },
+  title,
+  description,
+  alternates: { canonical: "/search", types: { "application/feed+json": FEED_PATH } },
   robots: { index: false, follow: true },
+  openGraph: { type: "website", siteName: "AgentOnStage", url: "/search", title, description },
+  twitter: { card: "summary_large_image", title, description },
 };
 
 export default function SearchPage() {
