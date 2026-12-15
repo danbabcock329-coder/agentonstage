@@ -77,6 +77,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly",
     priority: 0.6,
   }];
+  const toolsModified = modified(dates, "app/downloads/switcharoo/page.tsx");
+  const tools: MetadataRoute.Sitemap = [{
+    url: `${SITE_URL}/downloads/switcharoo`,
+    ...(toolsModified ? { lastModified: toolsModified } : {}),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }];
   const useCases: MetadataRoute.Sitemap = all.map((useCase) => {
     const lastModified = modified(dates, `content/use-cases/${useCase.slug}.md`);
     return {
@@ -111,5 +118,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "weekly",
     priority: 0.9,
   }];
-  return [...staticEntries, ...index, ...hubs, ...rig, ...generated, ...useCases];
+  return [...staticEntries, ...index, ...hubs, ...rig, ...tools, ...generated, ...useCases];
 }
