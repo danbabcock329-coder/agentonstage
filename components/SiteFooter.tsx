@@ -11,6 +11,7 @@ export default function SiteFooter({ hubs }: { hubs: { slug: string; name: strin
           <a href="/use-cases">All use cases</a>
           <a href="/tested">Tested on a real rig</a>
           <a href="/rig">Rig</a>
+          <a href="/downloads/switcharoo">Switcharoo</a>
           <a href="/submit">Submit</a>
           <a href="/sponsor">Sponsor</a>
           {hubs.map((hub) => <a href={`/${hub.slug}`} key={hub.slug}>{hub.name}</a>)}
