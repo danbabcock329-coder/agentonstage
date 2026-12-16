@@ -5,7 +5,7 @@ category: "Show Control"
 tools: ["Live Stage Assistant", "MCP", "Whisper"]
 difficulty: Advanced
 source_url: https://github.com/infrafast/LiveStageAssistant
-summary: "Live Stage Assistant takes typed or spoken commands and hands them to MCP servers such as XMSeries-MCP and QLCPlus-MCP. Local mode uses Whisper and Piper and does not run a local LLM. The monitor listens on port 8765."
+summary: "Live Stage Assistant hands commands to MCP servers such as XMSeries-MCP and QLCPlus-MCP. Local mode uses Whisper and Piper. The monitor listens on port 8765."
 ---
 
 ## What it does

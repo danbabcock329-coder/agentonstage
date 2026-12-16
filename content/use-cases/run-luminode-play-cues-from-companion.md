@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["Luminex LumiNode", "Luminex LumiCore", "Bitfocus Companion"]
 difficulty: Intermediate
 source_url: https://github.com/bitfocus/companion-module-luminex-luminode/blob/main/companion/HELP.md
-summary: "Companion module LumiNode 2.0.0 reaches a LumiNode or LumiCore on firmware 2.5.0 or later. Play Go takes the next cue. The current snapshot feedback is red, and the next cue is orange."
+summary: "Module LumiNode 2.0.0 reaches a LumiNode or LumiCore on firmware 2.5.0 or later. Play Go takes the next cue. Current snapshot is red. Next cue is orange."
 ---
 
 ## What it does

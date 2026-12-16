@@ -5,7 +5,7 @@ category: "LED/Video"
 tools: ["GodwinMix", "MCP", "HTTP"]
 difficulty: Beginner
 source_url: https://github.com/psmux/GodwinMix
-summary: "GodwinMix is one binary that is the switcher, the gmx CLI, and the MCP server. With the app open on the same machine, godwinmix mcp needs no address and no token."
+summary: "GodwinMix is one binary: the switcher, the gmx CLI, and the MCP server. With the app open on the same machine, godwinmix mcp needs no address and no token."
 ---
 
 ## What it does

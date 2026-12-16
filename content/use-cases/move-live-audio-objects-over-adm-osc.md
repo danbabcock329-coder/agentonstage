@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["ADM-OSC", "OSC"]
 difficulty: Intermediate
 source_url: https://immersive-audio-live.github.io/ADM-OSC/
-summary: "ADM-OSC 1.0 sends object position as OSC over UDP port 4001, and query replies use port 4002. /adm/obj/1/xyz is normalized x, y, z. A message with no arguments is a query."
+summary: "ADM-OSC 1.0 sends object position as OSC on UDP port 4001. Query replies use port 4002. /adm/obj/1/xyz is normalized x, y, z. No arguments means a query."
 ---
 
 ## What it does

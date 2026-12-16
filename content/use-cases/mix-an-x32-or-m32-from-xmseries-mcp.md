@@ -5,7 +5,7 @@ category: "Audio"
 tools: ["XMSeries-MCP", "Behringer X32", "Midas M32", "OSC", "MCP"]
 difficulty: Advanced
 source_url: https://github.com/infrafast/XMSeries-MCP
-summary: "XMSeries-MCP is an MCP server for X32 and M32 OSC, with a partial OSCXR mode for XAir and XR. The mixer port defaults to UDP 10023. HTTP mode listens on port 8787."
+summary: "XMSeries-MCP serves X32 and M32 OSC, with a partial OSCXR mode for XAir and XR. The mixer port defaults to UDP 10023. HTTP mode listens on port 8787."
 ---
 
 ## What it does
