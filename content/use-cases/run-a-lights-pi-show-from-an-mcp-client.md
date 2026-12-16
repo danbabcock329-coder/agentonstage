@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["Lights Pi", "QLC+", "MCP"]
 difficulty: Advanced
 source_url: https://github.com/gfargo/lights-pi/blob/main/docs/MCP_SERVER.md
-summary: "Lights Pi serves 99 MCP tools at http://lights.local:5001/mcp. That process posts to Flask on port 5000, which owns the QLC+ WebSocket on port 9999. The Operator preset cannot write raw DMX."
+summary: "Lights Pi serves 99 MCP tools at http://lights.local:5001/mcp. Flask on port 5000 owns the QLC+ WebSocket on port 9999. Operator preset cannot write raw DMX."
 ---
 
 ## What it does

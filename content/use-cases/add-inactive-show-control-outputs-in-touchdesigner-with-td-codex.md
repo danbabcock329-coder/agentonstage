@@ -5,7 +5,7 @@ category: "TouchDesigner"
 tools: ["TouchDesigner", "TD-Codex", "MCP", "Art-Net", "sACN", "OSC"]
 difficulty: Intermediate
 source_url: https://github.com/familienak-tech/Touchdesigner---MCP-server
-summary: "TD-Codex serves TouchDesigner MCP on port 5326 and a Node hub on port 3000. Art-Net, sACN, OSC, and MIDI outputs are created inactive unless the call sets active to true."
+summary: "TD-Codex serves TouchDesigner MCP on port 5326 and a Node hub on port 3000. Art-Net, sACN, OSC, and MIDI outputs start inactive unless active is true."
 ---
 
 ## What it does

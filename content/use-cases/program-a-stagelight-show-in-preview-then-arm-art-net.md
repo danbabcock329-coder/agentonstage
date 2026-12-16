@@ -5,7 +5,7 @@ category: "Lighting"
 tools: ["StageLight", "Art-Net", "OSC", "MCP"]
 difficulty: Intermediate
 source_url: https://github.com/crownemmanuel/stagelight
-summary: "StageLight starts with Art-Net disarmed. An MCP agent patches fixtures and records cues in the 3D preview. UDP 6454 transmits only after a person arms output in the app."
+summary: "StageLight starts with Art-Net disarmed. An MCP agent patches fixtures and records cues in the 3D preview. UDP 6454 transmits only after a person arms output."
 ---
 
 ## What it does
