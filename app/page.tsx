@@ -23,6 +23,17 @@ export default function Home(){
   const spotlight=FEATURED_PROTOCOLS.filter((id)=>protoCounts.has(id)).map((id)=>({id,count:protoCounts.get(id)??0}));
   const ld={"@context":"https://schema.org","@type":"CollectionPage",name:title,description,url:SITE_URL,mainEntity:{"@type":"ItemList",numberOfItems:featured.length,itemListElement:featured.map((useCase,index)=>({"@type":"ListItem",position:index+1,name:useCase.title,url:`${SITE_URL}/use-cases/${useCase.slug}`}))}};
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/>
+    <aside aria-label="Featured free tool" style={{margin:"0.9rem 0 0",padding:"0.9rem 1.1rem",border:"1px solid var(--line-strong)",borderLeft:"4px solid var(--amber)",borderRadius:10,display:"flex",flexWrap:"wrap",gap:"0.8rem 1.2rem",alignItems:"center",justifyContent:"space-between"}}>
+      <div style={{flex:"1 1 320px"}}>
+        <p className="kicker" style={{margin:0}}>New free tool · v1.0</p>
+        <strong style={{fontSize:"1.15rem"}}>X32-Sniffer / StageCheck</strong>
+        <p style={{margin:"0.25rem 0 0"}}>Catch hum, dimmer buzz, RF whistles and gain-structure problems across 32 X32 channels over Dante or USB, read-only, with a 30-second pre-show audit report.</p>
+      </div>
+      <p className="hero-actions" style={{margin:0}}>
+        <a className="ghost" href="/downloads/x32-sniffer">Get X32-Sniffer free</a>
+        <a href="/downloads/switcharoo">Also free: Switcharoo</a>
+      </p>
+    </aside>
     <header className="hero-home">
       <div className="hero-grid">
         <div>

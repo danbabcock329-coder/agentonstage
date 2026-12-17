@@ -14,6 +14,13 @@ export function buildSearchIndex(): SearchRecord[] {
   }));
   const pages: SearchRecord[] = [
     {
+      t: "X32-Sniffer / StageCheck",
+      u: "/downloads/x32-sniffer",
+      k: "Free download",
+      c: "Tool",
+      n: ["X32-Sniffer", "X32 Sniffer", "StageCheck", "X32", "M32", "download", "hum", "buzz", "dimmer buzz", "60Hz", "gain structure", "Dante", "DVS", "pre-show audit", "AV tool"],
+    },
+    {
       t: "Switcharoo",
       u: "/downloads/switcharoo",
       k: "Free download",

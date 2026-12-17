@@ -6,7 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "prebuild": "node scripts/decode-switcharoo.mjs"
+    "prebuild": "node scripts/decode-switcharoo.mjs && node scripts/decode-x32-sniffer.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
