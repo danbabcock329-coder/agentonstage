@@ -78,7 +78,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }];
   const toolsModified = modified(dates, "app/downloads/switcharoo/page.tsx");
+  const snifferModified = modified(dates, "app/downloads/x32-sniffer/page.tsx");
   const tools: MetadataRoute.Sitemap = [{
+    url: `${SITE_URL}/downloads/x32-sniffer`,
+    ...(snifferModified ? { lastModified: snifferModified } : {}),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }, {
     url: `${SITE_URL}/downloads/switcharoo`,
     ...(toolsModified ? { lastModified: toolsModified } : {}),
     changeFrequency: "monthly",
