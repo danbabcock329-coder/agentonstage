@@ -44,7 +44,7 @@ export default function RootLayout({children}:{children:React.ReactNode}){
     <a className="skip" href="#content">Skip to content</a>
     <IconSprite />
     <SiteHeader cues={cues} hubs={hubs} />
-    <main id="content">{children}</main>
+    <main id="content" tabIndex={-1}>{children}</main>
     <Newsletter />
     <SiteFooter hubs={hubs} />
     <Analytics />

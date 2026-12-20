@@ -5,7 +5,7 @@
   --ink: #f6f3ec;
   --muted: #c9c2b6;
   --line: rgba(246, 243, 236, 0.14);
-  --line-strong: rgba(246, 243, 236, 0.32);
+  --line-strong: rgba(246, 243, 236, 0.4); /* >=3:1 vs dark backgrounds (WCAG 1.4.11) */
   --amber: #ffb020;
   --amber-ink: #ffd48a;
   --cyan: #67e3ff;
@@ -69,12 +69,17 @@ main {
   padding: 0.55rem 0.8rem;
   border-radius: 8px;
 }
-.skip:focus { top: 0.6rem; }
+.skip:focus, .skip:focus-visible { top: 0.6rem; outline: 3px solid var(--ink); outline-offset: 2px; }
 
 :focus-visible {
   outline: 2px solid var(--focus);
   outline-offset: 3px;
 }
+main:focus { outline: none; }
+.legal { max-width: 46rem; }
+.legal-updated { color: var(--muted); font-family: var(--font-mono), ui-monospace, monospace; font-size: 0.82rem; }
+.site-footer .footer-legal { padding-top: 0.6rem; border-top: 1px solid var(--line); }
+.site-footer .footer-legal a { text-decoration: underline; text-underline-offset: 0.2em; }
 .visually-hidden {
   position: absolute;
   width: 1px;
