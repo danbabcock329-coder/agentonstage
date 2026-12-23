@@ -174,7 +174,8 @@ export default function X32Sniffer() {
           This page is the official source for downloads, updates and the full guide.
         </p>
         <p>
-          Also free: <a href="/downloads/switcharoo">Switcharoo</a>, a multi-port network switcher for AV techs.
+          Also free: <a href="/downloads/switcharoo">Switcharoo</a>, a multi-port network switcher for AV techs, and{" "}
+          <a href="/downloads/dante-quickstart">AgentOnStage Dante QuickStart</a>, a Windows preflight for Dante Controller.
         </p>
         <p><em>Built by AgentOnStage.</em></p>
       </article>
