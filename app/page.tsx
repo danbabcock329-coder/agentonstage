@@ -25,13 +25,14 @@ export default function Home(){
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/>
     <aside aria-label="Featured free tool" style={{margin:"0.9rem 0 0",padding:"0.9rem 1.1rem",border:"1px solid var(--line-strong)",borderLeft:"4px solid var(--amber)",borderRadius:10,display:"flex",flexWrap:"wrap",gap:"0.8rem 1.2rem",alignItems:"center",justifyContent:"space-between"}}>
       <div style={{flex:"1 1 320px"}}>
-        <p className="kicker" style={{margin:0}}>New free tool · v1.0</p>
-        <strong style={{fontSize:"1.15rem"}}>X32-Sniffer / StageCheck</strong>
-        <p style={{margin:"0.25rem 0 0"}}>Catch hum, dimmer buzz, RF whistles and gain-structure problems across 32 X32 channels over Dante or USB, read-only, with a 30-second pre-show audit report.</p>
+        <p className="kicker" style={{margin:0}}>New free tool</p>
+        <strong style={{fontSize:"1.15rem"}}>AgentOnStage Dante QuickStart</strong>
+        <p style={{margin:"0.25rem 0 0"}}>Windows preflight for Dante Controller: Tailscale /32 conflicts, a clean Dante Ethernet NIC, Bonjour firewall profiles, and stuck discovery services.</p>
       </div>
       <p className="hero-actions" style={{margin:0}}>
-        <a className="ghost" href="/downloads/x32-sniffer">Get X32-Sniffer free</a>
-        <a href="/downloads/switcharoo">Also free: Switcharoo</a>
+        <a className="ghost" href="/downloads/dante-quickstart">Get Dante QuickStart free</a>
+        <a href="/downloads/x32-sniffer">Also free: X32-Sniffer</a>
+        <a href="/downloads/switcharoo">Switcharoo</a>
       </p>
     </aside>
     <header className="hero-home">

@@ -27,6 +27,13 @@ export function buildSearchIndex(): SearchRecord[] {
       c: "Tool",
       n: ["Switcharoo", "download", "network switcher", "IP switcher", "multi-port", "network adapter", "Windows", "AV tool", "presets"],
     },
+    {
+      t: "AgentOnStage Dante QuickStart",
+      u: "/downloads/dante-quickstart",
+      k: "Free download",
+      c: "Tool",
+      n: ["Dante QuickStart", "Dante", "Dante Controller", "Tailscale", "Bonjour", "download", "Windows", "AV tool", "preflight"],
+    },
     { t: "Tested on a real rig", u: "/tested", k: "Page", c: "Page", n: ["rig tests", "bench"] },
     { t: "Rig: build a stack", u: "/rig", k: "Page", c: "Page", n: ["stack builder"] },
     { t: "All use cases", u: "/use-cases", k: "Page", c: "Page", n: ["index", "directory"] },

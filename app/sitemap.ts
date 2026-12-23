@@ -79,6 +79,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }];
   const toolsModified = modified(dates, "app/downloads/switcharoo/page.tsx");
   const snifferModified = modified(dates, "app/downloads/x32-sniffer/page.tsx");
+  const danteModified = modified(dates, "app/downloads/dante-quickstart/page.tsx");
   const tools: MetadataRoute.Sitemap = [{
     url: `${SITE_URL}/downloads/x32-sniffer`,
     ...(snifferModified ? { lastModified: snifferModified } : {}),
@@ -87,6 +88,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }, {
     url: `${SITE_URL}/downloads/switcharoo`,
     ...(toolsModified ? { lastModified: toolsModified } : {}),
+    changeFrequency: "monthly",
+    priority: 0.6,
+  }, {
+    url: `${SITE_URL}/downloads/dante-quickstart`,
+    ...(danteModified ? { lastModified: danteModified } : {}),
     changeFrequency: "monthly",
     priority: 0.6,
   }];

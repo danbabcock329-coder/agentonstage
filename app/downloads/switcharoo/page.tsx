@@ -100,6 +100,10 @@ export default function Switcharoo() {
           Switcharoo is free, and the PowerShell source is plain text you can open in any editor. Review the script before
           you run it, as you should with any script that changes network settings, and test it on your own setup before a show.
         </p>
+        <p>
+          Also free: <a href="/downloads/dante-quickstart">AgentOnStage Dante QuickStart</a>, a Windows preflight for Dante Controller, and{" "}
+          <a href="/downloads/x32-sniffer">X32-Sniffer</a>, a hum, buzz and gain-structure sniffer for X32.
+        </p>
         <p><em>Built by AgentOnStage.</em></p>
       </article>
     </>
