@@ -23,17 +23,28 @@ export default function Home(){
   const spotlight=FEATURED_PROTOCOLS.filter((id)=>protoCounts.has(id)).map((id)=>({id,count:protoCounts.get(id)??0}));
   const ld={"@context":"https://schema.org","@type":"CollectionPage",name:title,description,url:SITE_URL,mainEntity:{"@type":"ItemList",numberOfItems:featured.length,itemListElement:featured.map((useCase,index)=>({"@type":"ListItem",position:index+1,name:useCase.title,url:`${SITE_URL}/use-cases/${useCase.slug}`}))}};
   return (<><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(ld).replace(/</g,"\\u003c")}}/>
-    <aside aria-label="Featured free tool" style={{margin:"0.9rem 0 0",padding:"0.9rem 1.1rem",border:"1px solid var(--line-strong)",borderLeft:"4px solid var(--amber)",borderRadius:10,display:"flex",flexWrap:"wrap",gap:"0.8rem 1.2rem",alignItems:"center",justifyContent:"space-between"}}>
-      <div style={{flex:"1 1 320px"}}>
-        <p className="kicker" style={{margin:0}}>New free tool</p>
-        <strong style={{fontSize:"1.15rem"}}>AgentOnStage Dante QuickStart</strong>
-        <p style={{margin:"0.25rem 0 0"}}>Windows preflight for Dante Controller: Tailscale /32 conflicts, a clean Dante Ethernet NIC, Bonjour firewall profiles, and stuck discovery services.</p>
+    <aside aria-label="Free tools" style={{margin:"0.9rem 0 0",padding:"0.9rem 1.1rem",border:"1px solid var(--line-strong)",borderLeft:"4px solid var(--amber)",borderRadius:10,display:"grid",gap:"0.9rem"}}>
+      <div style={{display:"flex",flexWrap:"wrap",gap:"0.8rem 1.2rem",alignItems:"center",justifyContent:"space-between"}}>
+        <div style={{flex:"1 1 320px"}}>
+          <p className="kicker" style={{margin:0}}>New free tool</p>
+          <strong style={{fontSize:"1.15rem"}}>AgentOnStage Dante QuickStart</strong>
+          <p style={{margin:"0.25rem 0 0"}}>Windows preflight for Dante Controller: Tailscale /32 conflicts, a clean Dante Ethernet NIC, Bonjour firewall profiles, and stuck discovery services.</p>
+        </div>
+        <p className="hero-actions" style={{margin:0}}>
+          <a className="ghost" href="/downloads/dante-quickstart">Get Dante QuickStart free</a>
+        </p>
       </div>
-      <p className="hero-actions" style={{margin:0}}>
-        <a className="ghost" href="/downloads/dante-quickstart">Get Dante QuickStart free</a>
-        <a href="/downloads/x32-sniffer">Also free: X32-Sniffer</a>
-        <a href="/downloads/switcharoo">Switcharoo</a>
-      </p>
+      <div style={{display:"flex",flexWrap:"wrap",gap:"0.8rem 1.2rem",alignItems:"center",justifyContent:"space-between",paddingTop:"0.85rem",borderTop:"1px solid var(--line)"}}>
+        <div style={{flex:"1 1 320px"}}>
+          <p className="kicker" style={{margin:0}}>Also free</p>
+          <strong style={{fontSize:"1.15rem"}}>Switcharoo</strong>
+          <p style={{margin:"0.25rem 0 0"}}>Free Windows one-click network profile switcher for live AV and production rigs. Flip each laptop port between saved static IP presets and DHCP without digging through adapter settings.</p>
+        </div>
+        <p className="hero-actions" style={{margin:0}}>
+          <a className="ghost" href="/downloads/switcharoo">Get Switcharoo free</a>
+          <a href="/downloads/x32-sniffer">Also free: X32-Sniffer</a>
+        </p>
+      </div>
     </aside>
     <header className="hero-home">
       <div className="hero-grid">
