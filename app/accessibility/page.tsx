@@ -28,7 +28,7 @@ export default function Accessibility() {
         </ul>
 
         <h2>Feedback</h2>
-        <p>If you run into an accessibility barrier on this site, please tell us at <a href="mailto:newsletter@agentonstage.com">newsletter@agentonstage.com</a>. Include the page address and a short description of the problem, and we will work to fix it.</p>
+        <p>If you run into an accessibility barrier on this site, please tell us at <a href="mailto:contact@agentonstage.com">contact@agentonstage.com</a>. Include the page address and a short description of the problem, and we will work to fix it.</p>
       </div>
     </article>
   );

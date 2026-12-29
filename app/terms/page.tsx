@@ -31,7 +31,7 @@ export default function Terms() {
         <p>These terms are governed by the laws of the State of Nevada, USA.</p>
 
         <h2>Contact</h2>
-        <p>Questions about these terms can be sent to <a href="mailto:newsletter@agentonstage.com">newsletter@agentonstage.com</a>. See also our <a href="/privacy">Privacy Policy</a> and <a href="/accessibility">Accessibility Statement</a>.</p>
+        <p>Questions about these terms can be sent to <a href="mailto:contact@agentonstage.com">contact@agentonstage.com</a>. See also our <a href="/privacy">Privacy Policy</a> and <a href="/accessibility">Accessibility Statement</a>.</p>
       </div>
     </article>
   );

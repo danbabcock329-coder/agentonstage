@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "prebuild": "node scripts/decode-switcharoo.mjs && node scripts/decode-x32-sniffer.mjs && node scripts/decode-dante-quickstart.mjs"
+    "prebuild": "node scripts/decode-switcharoo.mjs && node scripts/decode-x32-sniffer.mjs && node scripts/decode-dante-quickstart.mjs",
+    "test": "node --experimental-strip-types --test tests/inbound.test.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
@@ -14,7 +15,8 @@
     "marked": "16.3.0",
     "next": "^15.5.28",
     "react": "19.1.0",
-    "react-dom": "19.1.0"
+    "react-dom": "19.1.0",
+    "resend": "^6.51.2"
   },
   "devDependencies": {
     "@types/node": "20.19.0",

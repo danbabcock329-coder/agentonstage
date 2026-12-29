@@ -22,7 +22,7 @@ export default function SiteFooter({ hubs }: { hubs: { slug: string; name: strin
           <a href="/privacy">Privacy Policy</a>
           <a href="/terms">Terms of Use</a>
           <a href="/accessibility">Accessibility</a>
-          <a href="mailto:newsletter@agentonstage.com">Contact</a>
+          <a href="mailto:contact@agentonstage.com">Contact</a>
         </nav>
         <small>© AgentOnStage. Each entry links to its original source. Labels mark commercial products and experimental tools.</small>
       </div>
