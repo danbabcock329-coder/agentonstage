@@ -45,6 +45,7 @@ export default function SiteHeader({ cues, hubs }: { cues: Cue[]; hubs: { slug: 
           <NavLink path={path} href="/rig">Rig</NavLink>
           <NavLink path={path} href="/downloads/x32-sniffer">X32-Sniffer</NavLink>
           <NavLink path={path} href="/downloads/switcharoo">Switcharoo</NavLink>
+          <NavLink path={path} href="/downloads/dante-quickstart">Dante QuickStart</NavLink>
           <NavLink path={path} href="/submit">Submit</NavLink>
           <NavLink path={path} href="/sponsor">Sponsor</NavLink>
         </div>

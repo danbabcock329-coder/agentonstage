@@ -1,0 +1,8 @@
+{
+  "adapterName": "Ethernet",
+  "mode": "static",
+  "staticIp": "10.0.50.20",
+  "prefixLength": 24,
+  "disconnectTailscale": true,
+  "launchDanteController": true
+}

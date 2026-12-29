@@ -51,7 +51,7 @@ export default function SearchResults() {
             className="search"
             type="search"
             name="q"
-            placeholder="Search by name: Switcharoo, X32, Enttec…"
+            placeholder="Search by name: Switcharoo, Dante QuickStart, X32…"
             autoComplete="off"
             value={query}
             onChange={(event) => change(event.target.value)}
