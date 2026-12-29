@@ -238,7 +238,7 @@ a.go::before {
   background: var(--go-ink);
 }
 a.go:hover { color: var(--go-ink); filter: brightness(1.05); }
-a.ghost, .hero-actions a:not(.go) {
+a.ghost, .hero-actions a:not(.go), .hero-actions .ghost {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
@@ -250,6 +250,11 @@ a.ghost, .hero-actions a:not(.go) {
   background: rgba(246, 243, 236, 0.03);
 }
 .hero-actions a:not(.go):hover { border-color: var(--amber); color: var(--ink); }
+.hero-actions .is-soon {
+  cursor: default;
+  color: var(--muted);
+  border-style: dashed;
+}
 
 .section-head {
   display: flex;
