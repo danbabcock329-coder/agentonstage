@@ -9,6 +9,9 @@ const STATIC_PAGES: { file: string; path: string; priority: number; changeFreque
   { file: "app/tested/page.tsx", path: "/tested", priority: 0.8, changeFrequency: "weekly" },
   { file: "app/submit/page.tsx", path: "/submit", priority: 0.4, changeFrequency: "monthly" },
   { file: "app/sponsor/page.tsx", path: "/sponsor", priority: 0.3, changeFrequency: "monthly" },
+  { file: "app/privacy/page.tsx", path: "/privacy", priority: 0.2, changeFrequency: "monthly" },
+  { file: "app/terms/page.tsx", path: "/terms", priority: 0.2, changeFrequency: "monthly" },
+  { file: "app/accessibility/page.tsx", path: "/accessibility", priority: 0.2, changeFrequency: "monthly" },
 ];
 
 function latestCommitDates(): Map<string, Date> {
