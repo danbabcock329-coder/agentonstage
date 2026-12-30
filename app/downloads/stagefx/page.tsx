@@ -44,7 +44,7 @@ export default function StageFX() {
       <header className="page-hero">
         <p className="kicker">{ready ? `Free tool · ${VERSION}` : "Free tool"}</p>
         <h1>StageFX by AgentOnStage</h1>
-        <p className="kicker">StageFX by AgentOnStage — live insert effects rack for Dante networks and audio interfaces</p>
+        <p className="kicker">Live insert effects rack for Dante networks and audio interfaces</p>
         <p>
           A standalone live effects rack for Windows with eight mono insert slots. Use it as a parallel send/return effect
           from your console over Dante Virtual Soundcard, or with any audio interface. It includes pitch correction, a
@@ -88,7 +88,8 @@ export default function StageFX() {
             watchdog that switches to Safe Bypass after repeated audio dropouts.
           </li>
           <li>
-            <strong>Presets:</strong> Lead Vocal Polish plus two effect presets. You can save your own presets.
+            <strong>Presets:</strong> Lead Vocal Polish, Hard Pitch Correction, and Talkbox Vocoder. You can save your own
+            presets.
           </li>
           <li>
             <strong>Demo mode:</strong> plays a built-in vocal phrase so you can try the effects on headphones without a
@@ -104,7 +105,7 @@ export default function StageFX() {
         <ul>
           <li>Windows 11.</li>
           <li>
-            Python 3. <code>start.bat</code> installs PyQt6, numpy and sounddevice on first run if they are missing.
+            Python 3. <code>start.bat</code> installs dependencies with pip on first run.
           </li>
           <li>
             An audio device. For Dante, that means Dante Virtual Soundcard (or a Dante-enabled interface) installed and
@@ -145,17 +146,31 @@ export default function StageFX() {
               <a href={ZIP} download>
                 stagefx.zip
               </a>{" "}
-              ({VERSION}, {SIZE}) contains the StageFX app, native DSP library, presets, <code>start.bat</code>,{" "}
-              <code>requirements.txt</code>, <code>README.md</code> and <code>LICENSE.txt</code>.
+              ({VERSION}, {SIZE}) contains:
             </>
           ) : (
             <>
-              When the release is published, <code>stagefx.zip</code> will contain the StageFX app, native DSP library,
-              presets, <code>start.bat</code>, <code>requirements.txt</code>, <code>README.md</code> and{" "}
-              <code>LICENSE.txt</code>.
+              When the release is published, <code>stagefx.zip</code> will contain:
             </>
           )}
         </p>
+        <ul>
+          <li><code>main.py</code></li>
+          <li><code>stagefx_bridge.py</code></li>
+          <li><code>audio_engine.py</code></li>
+          <li><code>dsp_native.py</code></li>
+          <li><code>dsp_fallback.py</code></li>
+          <li><code>presets.json</code></li>
+          <li><code>requirements.txt</code></li>
+          <li><code>start.bat</code></li>
+          <li><code>README.md</code></li>
+          <li><code>LICENSE.txt</code></li>
+          <li><code>build_dsp.sh</code></li>
+          <li><code>test_stagefx.py</code></li>
+          <li><code>dsp/stagefx_dsp.cpp</code></li>
+          <li><code>dsp/stagefx_dsp.dll</code></li>
+          <li><code>dsp/stagefx_dsp.so</code></li>
+        </ul>
         <DownloadVerify release={release} fileName="stagefx.zip" />
 
         <h2>Latency and live use</h2>

@@ -44,10 +44,8 @@ export default function ConsoleAssistant() {
       <header className="page-hero">
         <p className="kicker">{ready ? `Free tool · ${VERSION}` : "Free tool"}</p>
         <h1>AgentOnStage Console Assistant</h1>
-        <p>
-          AgentOnStage Console Assistant — for Behringer X32 consoles. Midas M32 consoles use the same OSC protocol; M32
-          support has not yet been tested.
-        </p>
+        <p className="kicker">For Behringer X32 consoles</p>
+        <p>Midas M32 consoles use the same OSC protocol; M32 support has not yet been tested.</p>
         <p>
           A guided live-sound assistant that talks to the console over OSC on your local network. It walks you through
           monitor ring-out and each instrument and voice, helps plan setup and routing, and can play a built-in test band
@@ -64,8 +62,7 @@ export default function ConsoleAssistant() {
         <h2>Who it&apos;s for</h2>
         <p>
           FOH and monitor engineers, church and venue techs, and volunteers who run a Behringer X32 and want a calmer,
-          step-by-step soundcheck, including days when the band isn&apos;t there yet. Midas M32 consoles use the same OSC
-          protocol; M32 support has not yet been tested.
+          step-by-step soundcheck, including days when the band isn&apos;t there yet.
         </p>
 
         <h2>What it does</h2>
@@ -114,18 +111,19 @@ export default function ConsoleAssistant() {
             <strong>Instrument, voice and microphone profiles</strong> as starting points for channel settings.
           </li>
           <li>
-            <strong>Bounded Auto-EQ and frequency goalposts</strong> that show suggested ranges on the analyzer.
+            <strong>Bounded Auto-EQ and frequency goalposts:</strong> Auto-EQ stays within -6 to +4.5 dB, and goalposts
+            show suggested ranges on the analyzer.
           </li>
           <li>
-            <strong>Interactive 4-band EQ editor</strong> with draggable handles. EQ writes are sent when you release a
-            handle.
+            <strong>Interactive 4-band EQ editor</strong> with draggable handles and sliders. Drags and sliders send on
+            release, the mouse wheel sends shortly after scrolling stops, and the EQ, low-cut and band-type buttons send
+            immediately.
           </li>
           <li>
-            <strong>Save, Home and Resume</strong> for soundcheck sessions.
+            <strong>Save, Home and Resume</strong> for soundcheck sessions. Sessions store no console address.
           </li>
           <li>
-            <strong>Electric Kit drum mode</strong> (1-channel mono, 2-channel stereo, or 3-channel with a separate kick
-            output), with a label scan that recognizes common e-drum channel names.
+            <strong>Electric Kit drum mode</strong> (mono, stereo L/R, or E-Kick + stereo), with e-drum label detection.
           </li>
         </ul>
 
@@ -134,12 +132,11 @@ export default function ConsoleAssistant() {
           <li>Windows 10 or Windows 11.</li>
           <li>Python 3.10 or newer.</li>
           <li>
-            Python packages: PyQt6, numpy and sounddevice (for the desktop windows and the Test Band Player). The Guided
-            Soundcheck server itself uses only the Python standard library.
+            Python packages: PyQt6, numpy and sounddevice. The launcher does not install dependencies.
           </li>
           <li>
             A Behringer X32 on the same wired network, reachable over OSC (UDP port 10023). Know the console&apos;s IP
-            address. Midas M32 consoles use the same OSC protocol; M32 support has not yet been tested.
+            address.
           </li>
           <li>Optional: Dante Virtual Soundcard for multichannel test-band playback; Ollama for offline AI chat; Claude Code for the MCP server.</li>
         </ul>
@@ -148,11 +145,17 @@ export default function ConsoleAssistant() {
         <ol>
           <li>Download the zip and extract it to a folder on the PC.</li>
           <li>
+            In that folder, run <code>py -m pip install -r requirements.txt</code>.
+          </li>
+          <li>
+            Run <code>start_chat.bat</code>.
+          </li>
+          <li>
             <strong>Save your current scene</strong> on the console or to a USB drive, and give the copy a clear name.
           </li>
           <li>
-            Start the desktop app, enter the console&apos;s IP address, and check the connection. If no console answers,
-            Guided Soundcheck runs in Demo / Practice Mode.
+            Enter the console&apos;s IP address and check the connection. If no console answers, Guided Soundcheck runs in
+            Demo / Practice Mode.
           </li>
           <li>
             Open <strong>Soundcheck Wizard</strong> and click <strong>Start Guided Soundcheck</strong>. Choose who&apos;s
@@ -172,16 +175,32 @@ export default function ConsoleAssistant() {
               <a href={ZIP} download>
                 console-assistant.zip
               </a>{" "}
-              ({VERSION}, {SIZE}) contains the app files, the Guided Soundcheck page, <code>README.md</code> and{" "}
-              <code>LICENSE.txt</code>.
+              ({VERSION}, {SIZE}) contains:
             </>
           ) : (
             <>
-              When the release is published, <code>console-assistant.zip</code> will contain the app files, the Guided
-              Soundcheck page, <code>README.md</code> and <code>LICENSE.txt</code>.
+              When the release is published, <code>console-assistant.zip</code> will contain:
             </>
           )}
         </p>
+        <ul>
+          <li><code>LICENSE.txt</code></li>
+          <li><code>README.md</code></li>
+          <li><code>requirements.txt</code></li>
+          <li><code>start_chat.bat</code></li>
+          <li><code>guided_soundcheck.py</code></li>
+          <li><code>guided_soundcheck_ui.html</code></li>
+          <li><code>routing_wizard.py</code></li>
+          <li><code>setup_wizard.py</code></li>
+          <li><code>soundcheck_wizard.py</code></li>
+          <li><code>stagefx_client.py</code></li>
+          <li><code>test_band_player.py</code></li>
+          <li><code>test_x32_ai.py</code></li>
+          <li><code>x32_best_practices.md</code></li>
+          <li><code>x32_chat_ui.py</code></li>
+          <li><code>x32_mcp.py</code></li>
+          <li><code>x32_osc.py</code></li>
+        </ul>
         <DownloadVerify release={release} fileName="console-assistant.zip" />
 
         <h2>Before you use it on a live console</h2>
